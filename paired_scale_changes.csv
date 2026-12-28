@@ -1,0 +1,541 @@
+model,relation,gap,reference_gap,gap_unit,metric,change_unit,change,lower95,upper95
+SALMONN,loudness,10,5,dB,positive,percentage points,4.62962962962963,0.4629629629629629,8.796296296296296
+SALMONN,loudness,10,5,dB,negative,percentage points,-4.62962962962963,-9.722222222222223,0.0
+SALMONN,loudness,10,5,dB,crossover,percentage points,-2.314814814814815,-6.018518518518518,0.9259259259259258
+SALMONN,loudness,10,5,dB,wrong_crossover,percentage points,-2.314814814814815,-6.018518518518518,0.9259259259259258
+SALMONN,loudness,10,5,dB,baseline,nats/token,0.17881175331614246,0.14045436733480374,0.2191856958307144
+SALMONN,loudness,10,5,dB,positive_lift,nats/token,0.012052379500549668,-0.011121163365405473,0.035532796603445285
+SALMONN,loudness,10,5,dB,negative_lift,nats/token,0.031378177904081365,0.008495789925131218,0.05386348399806614
+SALMONN,loudness,10,5,dB,interaction,nats/token,0.04343055740463105,0.029558735818293748,0.05723217274561526
+SALMONN,loudness,10,5,dB,direct_accuracy,percentage points,1.9675925925925926,-0.5787037037037037,4.62962962962963
+SALMONN,loudness,10,5,dB,noaudio_accuracy,percentage points,0.0,0.0,0.0
+SALMONN,loudness,15,5,dB,positive,percentage points,8.796296296296296,3.7037037037037033,13.88888888888889
+SALMONN,loudness,15,5,dB,negative,percentage points,-7.87037037037037,-13.425925925925927,-2.7777777777777777
+SALMONN,loudness,15,5,dB,crossover,percentage points,-2.314814814814815,-6.018518518518518,1.3888888888888888
+SALMONN,loudness,15,5,dB,wrong_crossover,percentage points,-3.2407407407407405,-6.944444444444445,0.0
+SALMONN,loudness,15,5,dB,baseline,nats/token,0.3572381762643038,0.3003972619844483,0.4166239213939577
+SALMONN,loudness,15,5,dB,positive_lift,nats/token,0.0036661261486407725,-0.024767817992623845,0.03350866695973053
+SALMONN,loudness,15,5,dB,negative_lift,nats/token,0.05404540602057834,0.024724821260677127,0.081796502651906
+SALMONN,loudness,15,5,dB,interaction,nats/token,0.05771153216921908,0.041652119799766366,0.07495211950499447
+SALMONN,loudness,15,5,dB,direct_accuracy,percentage points,3.8194444444444446,1.2731481481481481,6.25
+SALMONN,loudness,15,5,dB,noaudio_accuracy,percentage points,0.0,0.0,0.0
+SALMONN,loudness,20,5,dB,positive,percentage points,13.425925925925927,7.4074074074074066,19.444444444444446
+SALMONN,loudness,20,5,dB,negative,percentage points,-13.88888888888889,-19.444444444444446,-8.333333333333332
+SALMONN,loudness,20,5,dB,crossover,percentage points,-3.2407407407407405,-6.944444444444445,0.4629629629629629
+SALMONN,loudness,20,5,dB,wrong_crossover,percentage points,-2.7777777777777777,-6.944444444444445,0.9259259259259258
+SALMONN,loudness,20,5,dB,baseline,nats/token,0.5392064514584534,0.4662447882684046,0.6192258982279268
+SALMONN,loudness,20,5,dB,positive_lift,nats/token,-0.01076445592034748,-0.04809443016827433,0.02681932260123048
+SALMONN,loudness,20,5,dB,negative_lift,nats/token,0.08912610316748525,0.05361961640286471,0.12412212344705477
+SALMONN,loudness,20,5,dB,interaction,nats/token,0.07836164724713782,0.060253600965723436,0.09744955616747564
+SALMONN,loudness,20,5,dB,direct_accuracy,percentage points,3.8194444444444446,0.9259259259259258,6.712962962962964
+SALMONN,loudness,20,5,dB,noaudio_accuracy,percentage points,0.0,0.0,0.0
+SALMONN,duration,1.2,0.6,s,positive,percentage points,3.7037037037037033,-1.3888888888888888,8.796296296296296
+SALMONN,duration,1.2,0.6,s,negative,percentage points,-6.944444444444445,-12.037037037037036,-1.8518518518518516
+SALMONN,duration,1.2,0.6,s,crossover,percentage points,-3.7037037037037033,-7.4074074074074066,0.0
+SALMONN,duration,1.2,0.6,s,wrong_crossover,percentage points,-0.4629629629629629,-2.7777777777777777,1.8518518518518516
+SALMONN,duration,1.2,0.6,s,baseline,nats/token,0.20024691848829332,0.1519556649357968,0.2501553581694116
+SALMONN,duration,1.2,0.6,s,positive_lift,nats/token,-0.01821142787092375,-0.045341828180489416,0.009607103838144195
+SALMONN,duration,1.2,0.6,s,negative_lift,nats/token,0.040296633839705595,0.014574139802942003,0.06636014284969044
+SALMONN,duration,1.2,0.6,s,interaction,nats/token,0.022085205968781826,0.0058187873940875835,0.039233860182613815
+SALMONN,duration,1.2,0.6,s,direct_accuracy,percentage points,-0.23148148148148145,-2.7777777777777777,2.199074074074074
+SALMONN,duration,1.2,0.6,s,noaudio_accuracy,percentage points,0.0,0.0,0.0
+SALMONN,duration,1.8,0.6,s,positive,percentage points,7.87037037037037,1.3888888888888888,14.814814814814813
+SALMONN,duration,1.8,0.6,s,negative,percentage points,-10.648148148148149,-17.59259259259259,-4.166666666666666
+SALMONN,duration,1.8,0.6,s,crossover,percentage points,-3.7037037037037033,-7.4074074074074066,0.0
+SALMONN,duration,1.8,0.6,s,wrong_crossover,percentage points,-0.9259259259259258,-3.7037037037037033,1.3888888888888888
+SALMONN,duration,1.8,0.6,s,baseline,nats/token,0.33903944772989997,0.26873262537903536,0.4116954431149221
+SALMONN,duration,1.8,0.6,s,positive_lift,nats/token,-0.020785228501008366,-0.05210951127564468,0.01146705700624701
+SALMONN,duration,1.8,0.6,s,negative_lift,nats/token,0.06118003132393546,0.03015246133043577,0.09317319963793039
+SALMONN,duration,1.8,0.6,s,interaction,nats/token,0.040394802822927116,0.02260403884037089,0.05882921253863968
+SALMONN,duration,1.8,0.6,s,direct_accuracy,percentage points,2.430555555555556,-0.23148148148148145,5.092592592592593
+SALMONN,duration,1.8,0.6,s,noaudio_accuracy,percentage points,0.0,0.0,0.0
+SALMONN,duration,2.4,0.6,s,positive,percentage points,8.333333333333332,2.314814814814815,14.351851851851851
+SALMONN,duration,2.4,0.6,s,negative,percentage points,-12.5,-19.444444444444446,-5.555555555555555
+SALMONN,duration,2.4,0.6,s,crossover,percentage points,-3.2407407407407405,-6.944444444444445,0.0
+SALMONN,duration,2.4,0.6,s,wrong_crossover,percentage points,0.9259259259259258,-2.314814814814815,4.166666666666666
+SALMONN,duration,2.4,0.6,s,baseline,nats/token,0.4383141596010777,0.3587561937829509,0.5187632137467018
+SALMONN,duration,2.4,0.6,s,positive_lift,nats/token,-0.02767001698210018,-0.06220906110591542,0.006525057247403482
+SALMONN,duration,2.4,0.6,s,negative_lift,nats/token,0.06352133930296386,0.03004789899221809,0.09711448068672565
+SALMONN,duration,2.4,0.6,s,interaction,nats/token,0.03585132232086369,0.01635919852352639,0.05586855079719256
+SALMONN,duration,2.4,0.6,s,direct_accuracy,percentage points,0.11574074074074073,-2.199074074074074,2.314814814814815
+SALMONN,duration,2.4,0.6,s,noaudio_accuracy,percentage points,0.0,0.0,0.0
+MERaLiON,loudness,10,5,dB,positive,percentage points,3.7037037037037033,0.0,7.87037037037037
+MERaLiON,loudness,10,5,dB,negative,percentage points,-6.018518518518518,-10.185185185185185,-1.8518518518518516
+MERaLiON,loudness,10,5,dB,crossover,percentage points,-1.8518518518518516,-6.481481481481481,2.7777777777777777
+MERaLiON,loudness,10,5,dB,wrong_crossover,percentage points,0.4629629629629629,-2.314814814814815,3.2407407407407405
+MERaLiON,loudness,10,5,dB,baseline,nats/token,0.07652748730030037,0.03985679479716771,0.11425847364876113
+MERaLiON,loudness,10,5,dB,positive_lift,nats/token,-0.0027256417156927702,-0.02023062324829813,0.01451533809971986
+MERaLiON,loudness,10,5,dB,negative_lift,nats/token,0.05161495248051509,0.03192816834233959,0.07223576032147427
+MERaLiON,loudness,10,5,dB,interaction,nats/token,0.048889310764822315,0.033955244185170014,0.06330477070402628
+MERaLiON,loudness,10,5,dB,direct_accuracy,percentage points,1.3888888888888888,0.23148148148148145,2.662037037037037
+MERaLiON,loudness,10,5,dB,noaudio_accuracy,percentage points,0.0,0.0,0.0
+MERaLiON,loudness,15,5,dB,positive,percentage points,4.166666666666666,-0.4629629629629629,8.796296296296296
+MERaLiON,loudness,15,5,dB,negative,percentage points,-5.555555555555555,-10.648148148148149,-0.4629629629629629
+MERaLiON,loudness,15,5,dB,crossover,percentage points,-0.9259259259259258,-5.555555555555555,3.7037037037037033
+MERaLiON,loudness,15,5,dB,wrong_crossover,percentage points,0.4629629629629629,-2.3263888888888915,3.7037037037037033
+MERaLiON,loudness,15,5,dB,baseline,nats/token,0.17196412551084558,0.11091931301558397,0.23315713468295537
+MERaLiON,loudness,15,5,dB,positive_lift,nats/token,-0.0038183142572916127,-0.03096020029965586,0.022419656513878283
+MERaLiON,loudness,15,5,dB,negative_lift,nats/token,0.09276258735383036,0.05869471816866853,0.12852752307337775
+MERaLiON,loudness,15,5,dB,interaction,nats/token,0.08894427309653873,0.0623981205542232,0.1155997404142179
+MERaLiON,loudness,15,5,dB,direct_accuracy,percentage points,3.7037037037037033,1.8518518518518516,5.787037037037037
+MERaLiON,loudness,15,5,dB,noaudio_accuracy,percentage points,0.0,0.0,0.0
+MERaLiON,loudness,20,5,dB,positive,percentage points,6.481481481481481,0.4629629629629629,12.5
+MERaLiON,loudness,20,5,dB,negative,percentage points,-8.796296296296296,-14.351851851851851,-3.2407407407407405
+MERaLiON,loudness,20,5,dB,crossover,percentage points,-0.9259259259259258,-6.018518518518518,4.62962962962963
+MERaLiON,loudness,20,5,dB,wrong_crossover,percentage points,1.3888888888888888,-2.314814814814815,5.092592592592593
+MERaLiON,loudness,20,5,dB,baseline,nats/token,0.27835598799351885,0.19980673873748098,0.35701200446502157
+MERaLiON,loudness,20,5,dB,positive_lift,nats/token,-0.007486175553047501,-0.03802063041794886,0.02284776816685189
+MERaLiON,loudness,20,5,dB,negative_lift,nats/token,0.11081637701969198,0.06929017164292199,0.15324092719574423
+MERaLiON,loudness,20,5,dB,interaction,nats/token,0.10333020146664447,0.06860998503931665,0.137487426744156
+MERaLiON,loudness,20,5,dB,direct_accuracy,percentage points,4.050925925925926,2.083333333333333,6.1342592592592595
+MERaLiON,loudness,20,5,dB,noaudio_accuracy,percentage points,0.0,0.0,0.0
+MERaLiON,duration,1.2,0.6,s,positive,percentage points,1.3888888888888888,-3.7037037037037033,6.481481481481481
+MERaLiON,duration,1.2,0.6,s,negative,percentage points,-0.4629629629629629,-6.018518518518518,5.092592592592593
+MERaLiON,duration,1.2,0.6,s,crossover,percentage points,-1.3888888888888888,-5.555555555555555,3.2407407407407405
+MERaLiON,duration,1.2,0.6,s,wrong_crossover,percentage points,-2.314814814814815,-5.555555555555555,0.9259259259259258
+MERaLiON,duration,1.2,0.6,s,baseline,nats/token,0.16639961711404827,0.11827823395882052,0.21729955732767886
+MERaLiON,duration,1.2,0.6,s,positive_lift,nats/token,0.025349748384340055,0.004691462435434507,0.04663302941273264
+MERaLiON,duration,1.2,0.6,s,negative_lift,nats/token,0.03717823008174704,0.01591417200834484,0.058723715675110984
+MERaLiON,duration,1.2,0.6,s,interaction,nats/token,0.06252797846608713,0.04302709535943536,0.08245734650948258
+MERaLiON,duration,1.2,0.6,s,direct_accuracy,percentage points,2.083333333333333,0.8101851851851851,3.4722222222222223
+MERaLiON,duration,1.2,0.6,s,noaudio_accuracy,percentage points,0.0,0.0,0.0
+MERaLiON,duration,1.8,0.6,s,positive,percentage points,4.166666666666666,-0.4629629629629629,8.796296296296296
+MERaLiON,duration,1.8,0.6,s,negative,percentage points,-2.7777777777777777,-8.333333333333332,2.3263888888887205
+MERaLiON,duration,1.8,0.6,s,crossover,percentage points,0.0,-4.62962962962963,5.092592592592593
+MERaLiON,duration,1.8,0.6,s,wrong_crossover,percentage points,-1.3888888888888888,-4.166666666666666,1.3888888888888888
+MERaLiON,duration,1.8,0.6,s,baseline,nats/token,0.29687315539814774,0.2298987100883455,0.36902357878722697
+MERaLiON,duration,1.8,0.6,s,positive_lift,nats/token,0.052209011180282164,0.023674345447112853,0.08169210147702252
+MERaLiON,duration,1.8,0.6,s,negative_lift,nats/token,0.050371816527600734,0.023015241872062584,0.07754223402105734
+MERaLiON,duration,1.8,0.6,s,interaction,nats/token,0.10258082770788282,0.07374820897551744,0.13267887637277095
+MERaLiON,duration,1.8,0.6,s,direct_accuracy,percentage points,2.7777777777777777,1.1574074074074074,4.513888888888888
+MERaLiON,duration,1.8,0.6,s,noaudio_accuracy,percentage points,0.0,0.0,0.0
+MERaLiON,duration,2.4,0.6,s,positive,percentage points,1.3888888888888888,-3.7037037037037033,6.481481481481481
+MERaLiON,duration,2.4,0.6,s,negative,percentage points,-1.8518518518518516,-7.87037037037037,3.7037037037037033
+MERaLiON,duration,2.4,0.6,s,crossover,percentage points,-2.314814814814815,-6.944444444444445,2.314814814814815
+MERaLiON,duration,2.4,0.6,s,wrong_crossover,percentage points,-1.8518518518518516,-5.092592592592593,1.3888888888888888
+MERaLiON,duration,2.4,0.6,s,baseline,nats/token,0.38241875295262834,0.29244207123310284,0.47918899600999665
+MERaLiON,duration,2.4,0.6,s,positive_lift,nats/token,0.06691806041667013,0.031987243324314484,0.10244015506714167
+MERaLiON,duration,2.4,0.6,s,negative_lift,nats/token,0.044438228854109335,0.01092703192245586,0.0797511358412274
+MERaLiON,duration,2.4,0.6,s,interaction,nats/token,0.11135628927077953,0.08147067988226955,0.1422766717056849
+MERaLiON,duration,2.4,0.6,s,direct_accuracy,percentage points,3.125,1.5046296296296295,4.861111111111112
+MERaLiON,duration,2.4,0.6,s,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Kimi-Audio,loudness,10,5,dB,positive,percentage points,0.9259259259259258,-3.2407407407407405,5.092592592592593
+Kimi-Audio,loudness,10,5,dB,negative,percentage points,-0.9259259259259258,-4.62962962962963,2.7777777777777777
+Kimi-Audio,loudness,10,5,dB,crossover,percentage points,-0.4629629629629629,-4.166666666666666,3.2407407407407405
+Kimi-Audio,loudness,10,5,dB,wrong_crossover,percentage points,-0.4629629629629629,-2.314814814814815,0.9259259259259258
+Kimi-Audio,loudness,10,5,dB,baseline,nats/token,0.015232173945215012,-0.0193658122221617,0.04942098406617039
+Kimi-Audio,loudness,10,5,dB,positive_lift,nats/token,0.03326015259824273,0.011220055596045284,0.054956715320675094
+Kimi-Audio,loudness,10,5,dB,negative_lift,nats/token,0.006893661062761803,-0.015344071730754192,0.029260512347422288
+Kimi-Audio,loudness,10,5,dB,interaction,nats/token,0.04015381366100454,0.02573364253201742,0.055302721724507654
+Kimi-Audio,loudness,10,5,dB,direct_accuracy,percentage points,4.398148148148148,1.8518518518518516,7.060185185185184
+Kimi-Audio,loudness,10,5,dB,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Kimi-Audio,loudness,15,5,dB,positive,percentage points,0.9259259259259258,-4.62962962962963,6.018518518518518
+Kimi-Audio,loudness,15,5,dB,negative,percentage points,-2.7777777777777777,-7.87037037037037,2.314814814814815
+Kimi-Audio,loudness,15,5,dB,crossover,percentage points,-2.314814814814815,-6.944444444444445,2.7777777777777777
+Kimi-Audio,loudness,15,5,dB,wrong_crossover,percentage points,-0.4629629629629629,-2.314814814814815,1.3888888888888888
+Kimi-Audio,loudness,15,5,dB,baseline,nats/token,0.040285592255248664,-0.021106915794692576,0.10048948565182449
+Kimi-Audio,loudness,15,5,dB,positive_lift,nats/token,0.038880066451540504,0.003228864325241992,0.07506964682339701
+Kimi-Audio,loudness,15,5,dB,negative_lift,nats/token,0.03308713113350709,-0.003945475999815714,0.06992055204382455
+Kimi-Audio,loudness,15,5,dB,interaction,nats/token,0.0719671975850476,0.049287773973004725,0.0959650243188459
+Kimi-Audio,loudness,15,5,dB,direct_accuracy,percentage points,6.365740740740741,3.8194444444444446,9.25925925925926
+Kimi-Audio,loudness,15,5,dB,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Kimi-Audio,loudness,20,5,dB,positive,percentage points,2.314814814814815,-3.2407407407407405,7.4074074074074066
+Kimi-Audio,loudness,20,5,dB,negative,percentage points,-5.555555555555555,-10.648148148148149,-0.4629629629629629
+Kimi-Audio,loudness,20,5,dB,crossover,percentage points,-2.314814814814815,-7.4074074074074066,2.7777777777777777
+Kimi-Audio,loudness,20,5,dB,wrong_crossover,percentage points,0.9259259259259258,-1.3888888888888888,3.7037037037037033
+Kimi-Audio,loudness,20,5,dB,baseline,nats/token,0.07178337240688691,-0.008265630987777989,0.14982961896314884
+Kimi-Audio,loudness,20,5,dB,positive_lift,nats/token,0.03052705989390772,-0.01472426406841581,0.07621609435442847
+Kimi-Audio,loudness,20,5,dB,negative_lift,nats/token,0.06672261464708974,0.020337333377991637,0.11391141136983984
+Kimi-Audio,loudness,20,5,dB,interaction,nats/token,0.09724967454099748,0.06941122353375838,0.12531292569250324
+Kimi-Audio,loudness,20,5,dB,direct_accuracy,percentage points,6.712962962962964,3.935185185185185,9.609374999999957
+Kimi-Audio,loudness,20,5,dB,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Kimi-Audio,duration,1.2,0.6,s,positive,percentage points,0.4629629629629629,-4.166666666666666,5.092592592592593
+Kimi-Audio,duration,1.2,0.6,s,negative,percentage points,-3.7037037037037033,-9.25925925925926,1.8518518518518516
+Kimi-Audio,duration,1.2,0.6,s,crossover,percentage points,-4.62962962962963,-8.796296296296296,-0.4629629629629629
+Kimi-Audio,duration,1.2,0.6,s,wrong_crossover,percentage points,-1.3888888888888888,-4.62962962962963,1.8518518518518516
+Kimi-Audio,duration,1.2,0.6,s,baseline,nats/token,0.1417606648890891,0.09684468807701958,0.18796604782895873
+Kimi-Audio,duration,1.2,0.6,s,positive_lift,nats/token,-0.005682846747167204,-0.0448765045258196,0.03259990794924861
+Kimi-Audio,duration,1.2,0.6,s,negative_lift,nats/token,0.04948485714751661,0.013003224465256367,0.08939342184149067
+Kimi-Audio,duration,1.2,0.6,s,interaction,nats/token,0.043802010400349395,0.020080903034215,0.0690558059522573
+Kimi-Audio,duration,1.2,0.6,s,direct_accuracy,percentage points,3.009259259259259,0.4629629629629629,5.555555555555555
+Kimi-Audio,duration,1.2,0.6,s,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Kimi-Audio,duration,1.8,0.6,s,positive,percentage points,6.944444444444445,0.9259259259259258,12.962962962962962
+Kimi-Audio,duration,1.8,0.6,s,negative,percentage points,-7.4074074074074066,-12.5,-2.314814814814815
+Kimi-Audio,duration,1.8,0.6,s,crossover,percentage points,-1.8518518518518516,-6.018518518518518,2.314814814814815
+Kimi-Audio,duration,1.8,0.6,s,wrong_crossover,percentage points,-1.3888888888888888,-4.62962962962963,1.3888888888888888
+Kimi-Audio,duration,1.8,0.6,s,baseline,nats/token,0.32865620233343346,0.2608665037356689,0.40084829190632065
+Kimi-Audio,duration,1.8,0.6,s,positive_lift,nats/token,0.002235802907618333,-0.04978417396884791,0.053428640920502174
+Kimi-Audio,duration,1.8,0.6,s,negative_lift,nats/token,0.1025345157859867,0.054402953798778374,0.1555781905469306
+Kimi-Audio,duration,1.8,0.6,s,interaction,nats/token,0.10477031869360498,0.06883550381806623,0.14274074128147726
+Kimi-Audio,duration,1.8,0.6,s,direct_accuracy,percentage points,6.018518518518518,3.009259259259259,9.143518518518519
+Kimi-Audio,duration,1.8,0.6,s,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Kimi-Audio,duration,2.4,0.6,s,positive,percentage points,7.4074074074074066,1.8518518518518516,12.962962962962962
+Kimi-Audio,duration,2.4,0.6,s,negative,percentage points,-9.25925925925926,-15.74074074074074,-2.7777777777777777
+Kimi-Audio,duration,2.4,0.6,s,crossover,percentage points,-4.62962962962963,-9.25925925925926,0.0
+Kimi-Audio,duration,2.4,0.6,s,wrong_crossover,percentage points,-2.7777777777777777,-5.555555555555555,0.0
+Kimi-Audio,duration,2.4,0.6,s,baseline,nats/token,0.5647969918490082,0.4618531258730146,0.6725789103283797
+Kimi-Audio,duration,2.4,0.6,s,positive_lift,nats/token,-0.03196591659315208,-0.08816284471010638,0.0230721171651135
+Kimi-Audio,duration,2.4,0.6,s,negative_lift,nats/token,0.17030413130890223,0.11117663708409599,0.23466191561366248
+Kimi-Audio,duration,2.4,0.6,s,interaction,nats/token,0.1383382147157501,0.09321599372593768,0.18301655225477673
+Kimi-Audio,duration,2.4,0.6,s,direct_accuracy,percentage points,7.4074074074074066,4.398148148148148,10.532407407407407
+Kimi-Audio,duration,2.4,0.6,s,noaudio_accuracy,percentage points,0.0,0.0,0.0
+GAMA,loudness,10,5,dB,positive,percentage points,0.4629629629629629,-3.7037037037037033,4.62962962962963
+GAMA,loudness,10,5,dB,negative,percentage points,-3.2407407407407405,-7.87037037037037,0.9259259259259258
+GAMA,loudness,10,5,dB,crossover,percentage points,-2.314814814814815,-5.092592592592593,0.4629629629629629
+GAMA,loudness,10,5,dB,wrong_crossover,percentage points,0.4629629629629629,-2.314814814814815,3.2407407407407405
+GAMA,loudness,10,5,dB,baseline,nats/token,0.10899138644130238,0.07283583557241084,0.1503546130860872
+GAMA,loudness,10,5,dB,positive_lift,nats/token,-0.01532156182254689,-0.028086974839805993,-0.002737028848345239
+GAMA,loudness,10,5,dB,negative_lift,nats/token,0.02041811417784996,0.008120183504145765,0.033719493171844334
+GAMA,loudness,10,5,dB,interaction,nats/token,0.005096552355303084,-0.0006371276707671052,0.010725794306683644
+GAMA,loudness,10,5,dB,direct_accuracy,percentage points,1.8518518518518516,-0.11574074074074073,3.935185185185185
+GAMA,loudness,10,5,dB,noaudio_accuracy,percentage points,0.0,0.0,0.0
+GAMA,loudness,15,5,dB,positive,percentage points,8.796296296296296,2.7777777777777777,15.277777777777779
+GAMA,loudness,15,5,dB,negative,percentage points,-8.333333333333332,-13.88888888888889,-2.314814814814815
+GAMA,loudness,15,5,dB,crossover,percentage points,0.0,-3.7037037037037033,3.7037037037037033
+GAMA,loudness,15,5,dB,wrong_crossover,percentage points,-0.4629629629629629,-3.7037037037037033,2.7777777777777777
+GAMA,loudness,15,5,dB,baseline,nats/token,0.23328584571476613,0.1798669023556189,0.29214811430512305
+GAMA,loudness,15,5,dB,positive_lift,nats/token,-0.02405170227592935,-0.04578758228527328,-0.0031168780534246887
+GAMA,loudness,15,5,dB,negative_lift,nats/token,0.03764325854058186,0.016106830055121063,0.0603919669944744
+GAMA,loudness,15,5,dB,interaction,nats/token,0.013591556264652504,0.003950685689923443,0.023154281223758868
+GAMA,loudness,15,5,dB,direct_accuracy,percentage points,3.125,1.0416666666666665,5.439814814814815
+GAMA,loudness,15,5,dB,noaudio_accuracy,percentage points,0.0,0.0,0.0
+GAMA,loudness,20,5,dB,positive,percentage points,19.444444444444446,12.5,26.38888888888889
+GAMA,loudness,20,5,dB,negative,percentage points,-16.203703703703702,-22.22222222222222,-9.722222222222223
+GAMA,loudness,20,5,dB,crossover,percentage points,1.8518518518518516,-1.8518518518518516,5.555555555555555
+GAMA,loudness,20,5,dB,wrong_crossover,percentage points,-1.3888888888888888,-4.62962962962963,1.8518518518518516
+GAMA,loudness,20,5,dB,baseline,nats/token,0.3889705019819629,0.3207047115217177,0.45993820386406004
+GAMA,loudness,20,5,dB,positive_lift,nats/token,-0.03533099795902737,-0.06615152013214333,-0.005631068894846003
+GAMA,loudness,20,5,dB,negative_lift,nats/token,0.05661744064886712,0.024897881647831716,0.0890700510961635
+GAMA,loudness,20,5,dB,interaction,nats/token,0.021286442689839747,0.007974536222984102,0.03444082240675418
+GAMA,loudness,20,5,dB,direct_accuracy,percentage points,4.282407407407407,1.9675925925925926,6.828703703703703
+GAMA,loudness,20,5,dB,noaudio_accuracy,percentage points,0.0,0.0,0.0
+GAMA,duration,1.2,0.6,s,positive,percentage points,3.2407407407407405,-2.314814814814815,9.25925925925926
+GAMA,duration,1.2,0.6,s,negative,percentage points,-1.3888888888888888,-7.4074074074074066,5.092592592592593
+GAMA,duration,1.2,0.6,s,crossover,percentage points,0.0,-2.314814814814815,2.314814814814815
+GAMA,duration,1.2,0.6,s,wrong_crossover,percentage points,-1.8518518518518516,-4.62962962962963,0.4629629629629629
+GAMA,duration,1.2,0.6,s,baseline,nats/token,0.23012107860285944,0.17409258842958555,0.2881661749226593
+GAMA,duration,1.2,0.6,s,positive_lift,nats/token,-0.016020418212537253,-0.04335964682261491,0.011184443432442183
+GAMA,duration,1.2,0.6,s,negative_lift,nats/token,0.03279477957628954,0.006072006783716865,0.05912486984481949
+GAMA,duration,1.2,0.6,s,interaction,nats/token,0.016774361363752297,0.007936873912183997,0.02487894440631071
+GAMA,duration,1.2,0.6,s,direct_accuracy,percentage points,1.1574074074074074,-0.6944444444444444,3.125
+GAMA,duration,1.2,0.6,s,noaudio_accuracy,percentage points,0.0,0.0,0.0
+GAMA,duration,1.8,0.6,s,positive,percentage points,12.037037037037036,6.481481481481481,17.59259259259259
+GAMA,duration,1.8,0.6,s,negative,percentage points,-7.4074074074074066,-12.962962962962962,-2.314814814814815
+GAMA,duration,1.8,0.6,s,crossover,percentage points,2.7777777777777777,-0.4629629629629629,6.018518518518518
+GAMA,duration,1.8,0.6,s,wrong_crossover,percentage points,-1.8518518518518516,-4.62962962962963,0.4629629629629629
+GAMA,duration,1.8,0.6,s,baseline,nats/token,0.40084663003353477,0.3219643121649306,0.48517570902866564
+GAMA,duration,1.8,0.6,s,positive_lift,nats/token,-0.02268391470938565,-0.05760441818164587,0.011067461661386432
+GAMA,duration,1.8,0.6,s,negative_lift,nats/token,0.052287541283355395,0.020828334241198915,0.08478852570326417
+GAMA,duration,1.8,0.6,s,interaction,nats/token,0.02960362657396974,0.017088125908365285,0.042298986530339935
+GAMA,duration,1.8,0.6,s,direct_accuracy,percentage points,1.1574074074074074,-1.3888888888888888,3.590856481481439
+GAMA,duration,1.8,0.6,s,noaudio_accuracy,percentage points,0.0,0.0,0.0
+GAMA,duration,2.4,0.6,s,positive,percentage points,15.277777777777779,9.25925925925926,21.296296296296298
+GAMA,duration,2.4,0.6,s,negative,percentage points,-13.425925925925927,-19.444444444444446,-7.4074074074074066
+GAMA,duration,2.4,0.6,s,crossover,percentage points,-0.4629629629629629,-2.7777777777777777,1.8518518518518516
+GAMA,duration,2.4,0.6,s,wrong_crossover,percentage points,-2.314814814814815,-5.092592592592593,0.4629629629629629
+GAMA,duration,2.4,0.6,s,baseline,nats/token,0.5184491505635648,0.41889679370404975,0.6195167070719785
+GAMA,duration,2.4,0.6,s,positive_lift,nats/token,-0.02329313530599024,-0.06331777308713472,0.017138451867433808
+GAMA,duration,2.4,0.6,s,negative_lift,nats/token,0.06050448716608011,0.020585708300625786,0.0995789454538983
+GAMA,duration,2.4,0.6,s,interaction,nats/token,0.037211351860089836,0.02353203925743366,0.0507222051751065
+GAMA,duration,2.4,0.6,s,direct_accuracy,percentage points,0.8101851851851851,-1.7361111111111112,3.356481481481482
+GAMA,duration,2.4,0.6,s,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Audio Flamingo 3,loudness,10,5,dB,positive,percentage points,6.481481481481481,2.7777777777777777,10.648148148148149
+Audio Flamingo 3,loudness,10,5,dB,negative,percentage points,-2.7777777777777777,-6.944444444444445,1.3888888888888888
+Audio Flamingo 3,loudness,10,5,dB,crossover,percentage points,4.166666666666666,0.0,8.333333333333332
+Audio Flamingo 3,loudness,10,5,dB,wrong_crossover,percentage points,0.4629629629629629,-3.2407407407407405,3.7037037037037033
+Audio Flamingo 3,loudness,10,5,dB,baseline,nats/token,0.1345946958985649,0.07828893726307143,0.18953292291687193
+Audio Flamingo 3,loudness,10,5,dB,positive_lift,nats/token,0.05184879972921511,0.019761487835340867,0.08536685886046176
+Audio Flamingo 3,loudness,10,5,dB,negative_lift,nats/token,0.06426562986087068,0.029960230395076733,0.09824466257499807
+Audio Flamingo 3,loudness,10,5,dB,interaction,nats/token,0.1161144295900858,0.0898577702785128,0.143987640116389
+Audio Flamingo 3,loudness,10,5,dB,direct_accuracy,percentage points,1.8518518518518516,0.6944444444444444,3.125
+Audio Flamingo 3,loudness,10,5,dB,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Audio Flamingo 3,loudness,15,5,dB,positive,percentage points,11.574074074074074,6.944444444444445,16.666666666666664
+Audio Flamingo 3,loudness,15,5,dB,negative,percentage points,-5.092592592592593,-10.648148148148149,0.4629629629629629
+Audio Flamingo 3,loudness,15,5,dB,crossover,percentage points,3.7037037037037033,-2.314814814814815,9.722222222222223
+Audio Flamingo 3,loudness,15,5,dB,wrong_crossover,percentage points,-2.7777777777777777,-6.018518518518518,-0.4629629629629629
+Audio Flamingo 3,loudness,15,5,dB,baseline,nats/token,0.3017020416492677,0.2089256882755003,0.3920818403223322
+Audio Flamingo 3,loudness,15,5,dB,positive_lift,nats/token,0.05428380091613426,0.0025477416806586987,0.10795645136649316
+Audio Flamingo 3,loudness,15,5,dB,negative_lift,nats/token,0.15002612708357996,0.09132016496407437,0.20651564749996504
+Audio Flamingo 3,loudness,15,5,dB,interaction,nats/token,0.20430992799971417,0.16365614942109055,0.2469991744323748
+Audio Flamingo 3,loudness,15,5,dB,direct_accuracy,percentage points,2.314814814814815,0.6944444444444444,4.050925925925926
+Audio Flamingo 3,loudness,15,5,dB,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Audio Flamingo 3,loudness,20,5,dB,positive,percentage points,12.037037037037036,6.944444444444445,17.12962962962963
+Audio Flamingo 3,loudness,20,5,dB,negative,percentage points,-6.018518518518518,-12.037037037037036,0.0
+Audio Flamingo 3,loudness,20,5,dB,crossover,percentage points,3.2407407407407405,-2.314814814814815,8.796296296296296
+Audio Flamingo 3,loudness,20,5,dB,wrong_crossover,percentage points,-2.7777777777777777,-5.555555555555555,-0.4629629629629629
+Audio Flamingo 3,loudness,20,5,dB,baseline,nats/token,0.4803018207926055,0.3609709690136343,0.5973493723585076
+Audio Flamingo 3,loudness,20,5,dB,positive_lift,nats/token,0.004159855521007787,-0.06654522387385708,0.07531179445218969
+Audio Flamingo 3,loudness,20,5,dB,negative_lift,nats/token,0.25212542466745824,0.17744210516532802,0.3274697578801662
+Audio Flamingo 3,loudness,20,5,dB,interaction,nats/token,0.2562852801884659,0.2071847267066772,0.3078304443577269
+Audio Flamingo 3,loudness,20,5,dB,direct_accuracy,percentage points,3.009259259259259,0.6944444444444444,5.324074074074074
+Audio Flamingo 3,loudness,20,5,dB,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Audio Flamingo 3,duration,1.2,0.6,s,positive,percentage points,5.092592592592593,0.0,10.185185185185185
+Audio Flamingo 3,duration,1.2,0.6,s,negative,percentage points,-5.555555555555555,-10.648148148148149,0.0
+Audio Flamingo 3,duration,1.2,0.6,s,crossover,percentage points,0.9259259259259258,-4.62962962962963,6.944444444444445
+Audio Flamingo 3,duration,1.2,0.6,s,wrong_crossover,percentage points,1.3888888888888888,-0.4629629629629629,3.7037037037037033
+Audio Flamingo 3,duration,1.2,0.6,s,baseline,nats/token,0.21565216544118362,0.1561807231977742,0.27567600500815664
+Audio Flamingo 3,duration,1.2,0.6,s,positive_lift,nats/token,0.020813457884600175,-0.01563503728226537,0.05849715242059391
+Audio Flamingo 3,duration,1.2,0.6,s,negative_lift,nats/token,0.11329652745163005,0.07118677852599867,0.1555299634878574
+Audio Flamingo 3,duration,1.2,0.6,s,interaction,nats/token,0.13410998533623028,0.10047399933180856,0.16781921900337732
+Audio Flamingo 3,duration,1.2,0.6,s,direct_accuracy,percentage points,4.62962962962963,2.430555555555556,7.060185185185184
+Audio Flamingo 3,duration,1.2,0.6,s,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Audio Flamingo 3,duration,1.8,0.6,s,positive,percentage points,9.25925925925926,4.166666666666666,14.351851851851851
+Audio Flamingo 3,duration,1.8,0.6,s,negative,percentage points,-8.333333333333332,-15.74074074074074,-1.3888888888888888
+Audio Flamingo 3,duration,1.8,0.6,s,crossover,percentage points,1.3888888888888888,-4.166666666666666,6.944444444444445
+Audio Flamingo 3,duration,1.8,0.6,s,wrong_crossover,percentage points,0.4629629629629629,-0.9259259259259258,2.314814814814815
+Audio Flamingo 3,duration,1.8,0.6,s,baseline,nats/token,0.383011126856935,0.2885489522895932,0.47768220397518046
+Audio Flamingo 3,duration,1.8,0.6,s,positive_lift,nats/token,0.031896307588856275,-0.023353094589906056,0.08761084439296299
+Audio Flamingo 3,duration,1.8,0.6,s,negative_lift,nats/token,0.21627603806043913,0.1482517269662575,0.2835441692753972
+Audio Flamingo 3,duration,1.8,0.6,s,interaction,nats/token,0.2481723456492955,0.20231805213730852,0.2951169389175494
+Audio Flamingo 3,duration,1.8,0.6,s,direct_accuracy,percentage points,9.49074074074074,6.712962962962964,12.5
+Audio Flamingo 3,duration,1.8,0.6,s,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Audio Flamingo 3,duration,2.4,0.6,s,positive,percentage points,9.722222222222223,4.166666666666666,15.277777777777779
+Audio Flamingo 3,duration,2.4,0.6,s,negative,percentage points,-9.25925925925926,-16.666666666666664,-2.314814814814815
+Audio Flamingo 3,duration,2.4,0.6,s,crossover,percentage points,0.0,-5.555555555555555,5.555555555555555
+Audio Flamingo 3,duration,2.4,0.6,s,wrong_crossover,percentage points,-0.4629629629629629,-2.314814814814815,0.9259259259259258
+Audio Flamingo 3,duration,2.4,0.6,s,baseline,nats/token,0.5425205817078455,0.4283298847016361,0.6571653346891443
+Audio Flamingo 3,duration,2.4,0.6,s,positive_lift,nats/token,0.0578968829220842,-0.008339804703911175,0.1256368181344297
+Audio Flamingo 3,duration,2.4,0.6,s,negative_lift,nats/token,0.26798119056632014,0.192228978495502,0.3451045084185247
+Audio Flamingo 3,duration,2.4,0.6,s,interaction,nats/token,0.3258780734884042,0.270235842736658,0.38177422767450864
+Audio Flamingo 3,duration,2.4,0.6,s,direct_accuracy,percentage points,13.310185185185187,10.416666666666668,16.319444444444446
+Audio Flamingo 3,duration,2.4,0.6,s,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Audio Flamingo Next,loudness,10,5,dB,positive,percentage points,5.092592592592593,1.3888888888888888,8.796296296296296
+Audio Flamingo Next,loudness,10,5,dB,negative,percentage points,-1.3888888888888888,-5.555555555555555,2.314814814814815
+Audio Flamingo Next,loudness,10,5,dB,crossover,percentage points,2.314814814814815,-1.8518518518518516,6.481481481481481
+Audio Flamingo Next,loudness,10,5,dB,wrong_crossover,percentage points,-1.3888888888888888,-3.7037037037037033,0.4629629629629629
+Audio Flamingo Next,loudness,10,5,dB,baseline,nats/token,0.19821899406905466,0.15923092289128055,0.23678678596307792
+Audio Flamingo Next,loudness,10,5,dB,positive_lift,nats/token,0.035606215170682194,0.017206279555337493,0.055224247512710954
+Audio Flamingo Next,loudness,10,5,dB,negative_lift,nats/token,0.10256669085994172,0.08141648530101105,0.12517133932623548
+Audio Flamingo Next,loudness,10,5,dB,interaction,nats/token,0.13817290603062396,0.11424546373389795,0.16377288858517966
+Audio Flamingo Next,loudness,10,5,dB,direct_accuracy,percentage points,2.662037037037037,1.5046296296296295,4.050925925925926
+Audio Flamingo Next,loudness,10,5,dB,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Audio Flamingo Next,loudness,15,5,dB,positive,percentage points,5.555555555555555,0.9259259259259258,10.185185185185185
+Audio Flamingo Next,loudness,15,5,dB,negative,percentage points,-4.166666666666666,-8.796296296296296,0.4629629629629629
+Audio Flamingo Next,loudness,15,5,dB,crossover,percentage points,0.0,-4.62962962962963,5.092592592592593
+Audio Flamingo Next,loudness,15,5,dB,wrong_crossover,percentage points,-1.3888888888888888,-3.7037037037037033,0.4629629629629629
+Audio Flamingo Next,loudness,15,5,dB,baseline,nats/token,0.3939343298723228,0.32614855797872916,0.4623195103663882
+Audio Flamingo Next,loudness,15,5,dB,positive_lift,nats/token,0.03269993885419637,0.0041315743332340695,0.061341496479444355
+Audio Flamingo Next,loudness,15,5,dB,negative_lift,nats/token,0.21062776240466552,0.17329373783933624,0.2505628848446912
+Audio Flamingo Next,loudness,15,5,dB,interaction,nats/token,0.2433277012588619,0.2033491428211354,0.2851792457299567
+Audio Flamingo Next,loudness,15,5,dB,direct_accuracy,percentage points,4.74537037037037,2.8935185185185186,6.828703703703703
+Audio Flamingo Next,loudness,15,5,dB,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Audio Flamingo Next,loudness,20,5,dB,positive,percentage points,8.796296296296296,3.2407407407407405,14.351851851851851
+Audio Flamingo Next,loudness,20,5,dB,negative,percentage points,-9.25925925925926,-14.351851851851851,-4.166666666666666
+Audio Flamingo Next,loudness,20,5,dB,crossover,percentage points,-0.4629629629629629,-6.018518518518518,5.092592592592593
+Audio Flamingo Next,loudness,20,5,dB,wrong_crossover,percentage points,0.0,-2.7777777777777777,2.7777777777777777
+Audio Flamingo Next,loudness,20,5,dB,baseline,nats/token,0.5959307274805957,0.5065243051625097,0.6855721551775428
+Audio Flamingo Next,loudness,20,5,dB,positive_lift,nats/token,0.00842407184303919,-0.02668161040193956,0.04365802606890879
+Audio Flamingo Next,loudness,20,5,dB,negative_lift,nats/token,0.3034600382311229,0.2541126247711732,0.35678733139424257
+Audio Flamingo Next,loudness,20,5,dB,interaction,nats/token,0.31188411007416217,0.26267476897997927,0.36398401199841973
+Audio Flamingo Next,loudness,20,5,dB,direct_accuracy,percentage points,5.439814814814815,3.4722222222222223,7.638888888888889
+Audio Flamingo Next,loudness,20,5,dB,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Audio Flamingo Next,duration,1.2,0.6,s,positive,percentage points,1.3888888888888888,-2.7777777777777777,5.555555555555555
+Audio Flamingo Next,duration,1.2,0.6,s,negative,percentage points,0.0,-5.092592592592593,5.555555555555555
+Audio Flamingo Next,duration,1.2,0.6,s,crossover,percentage points,1.3888888888888888,-3.7037037037037033,6.481481481481481
+Audio Flamingo Next,duration,1.2,0.6,s,wrong_crossover,percentage points,0.0,-2.314814814814815,2.314814814814815
+Audio Flamingo Next,duration,1.2,0.6,s,baseline,nats/token,0.2245170998217805,0.17740827523130845,0.27543449568729117
+Audio Flamingo Next,duration,1.2,0.6,s,positive_lift,nats/token,0.048972147782299094,0.026647170591856787,0.07170856848482253
+Audio Flamingo Next,duration,1.2,0.6,s,negative_lift,nats/token,0.13470210048266673,0.10723863821201264,0.16239774267066287
+Audio Flamingo Next,duration,1.2,0.6,s,interaction,nats/token,0.1836742482649658,0.15424459100545945,0.2142215480091827
+Audio Flamingo Next,duration,1.2,0.6,s,direct_accuracy,percentage points,4.282407407407407,2.5462962962962963,6.018518518518518
+Audio Flamingo Next,duration,1.2,0.6,s,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Audio Flamingo Next,duration,1.8,0.6,s,positive,percentage points,5.555555555555555,0.4629629629629629,11.11111111111111
+Audio Flamingo Next,duration,1.8,0.6,s,negative,percentage points,1.8518518518518516,-4.62962962962963,7.87037037037037
+Audio Flamingo Next,duration,1.8,0.6,s,crossover,percentage points,6.481481481481481,-0.4629629629629629,12.962962962962962
+Audio Flamingo Next,duration,1.8,0.6,s,wrong_crossover,percentage points,-0.9259259259259258,-3.7037037037037033,1.3888888888888888
+Audio Flamingo Next,duration,1.8,0.6,s,baseline,nats/token,0.36876121006800394,0.2993854731111342,0.44051233017992286
+Audio Flamingo Next,duration,1.8,0.6,s,positive_lift,nats/token,0.09056908752828115,0.05893344465328839,0.12254496572746955
+Audio Flamingo Next,duration,1.8,0.6,s,negative_lift,nats/token,0.21663560678507016,0.17938101743788093,0.2531874370802665
+Audio Flamingo Next,duration,1.8,0.6,s,interaction,nats/token,0.30720469431335123,0.26797815642969147,0.3476537171824878
+Audio Flamingo Next,duration,1.8,0.6,s,direct_accuracy,percentage points,10.300925925925926,7.75462962962963,12.962962962962962
+Audio Flamingo Next,duration,1.8,0.6,s,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Audio Flamingo Next,duration,2.4,0.6,s,positive,percentage points,7.87037037037037,2.7777777777777777,12.962962962962962
+Audio Flamingo Next,duration,2.4,0.6,s,negative,percentage points,0.4629629629629629,-6.018518518518518,6.944444444444445
+Audio Flamingo Next,duration,2.4,0.6,s,crossover,percentage points,6.944444444444445,0.4629629629629629,13.425925925925927
+Audio Flamingo Next,duration,2.4,0.6,s,wrong_crossover,percentage points,-1.3888888888888888,-3.7037037037037033,0.9259259259259258
+Audio Flamingo Next,duration,2.4,0.6,s,baseline,nats/token,0.5317418035819522,0.4468492833664303,0.6219506431227138
+Audio Flamingo Next,duration,2.4,0.6,s,positive_lift,nats/token,0.10506722392198789,0.06634124555974964,0.14444225182484874
+Audio Flamingo Next,duration,2.4,0.6,s,negative_lift,nats/token,0.26287012865317205,0.22104310659722062,0.3060281049400871
+Audio Flamingo Next,duration,2.4,0.6,s,interaction,nats/token,0.36793735257515997,0.3247272095216281,0.4106521858004514
+Audio Flamingo Next,duration,2.4,0.6,s,direct_accuracy,percentage points,13.310185185185187,10.532407407407407,16.203703703703702
+Audio Flamingo Next,duration,2.4,0.6,s,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Qwen2-Audio,loudness,10,5,dB,positive,percentage points,5.555555555555555,1.3888888888888888,9.722222222222223
+Qwen2-Audio,loudness,10,5,dB,negative,percentage points,-2.314814814814815,-6.944444444444445,1.8518518518518516
+Qwen2-Audio,loudness,10,5,dB,crossover,percentage points,2.314814814814815,-1.8518518518518516,6.481481481481481
+Qwen2-Audio,loudness,10,5,dB,wrong_crossover,percentage points,-0.9259259259259258,-4.166666666666666,2.314814814814815
+Qwen2-Audio,loudness,10,5,dB,baseline,nats/token,0.24190942748293634,0.17032228584498413,0.3165023542596773
+Qwen2-Audio,loudness,10,5,dB,positive_lift,nats/token,0.035801216795398966,-0.0036460063134219024,0.07425574460114165
+Qwen2-Audio,loudness,10,5,dB,negative_lift,nats/token,0.020069286010587176,-0.01949684871963244,0.06014683850434127
+Qwen2-Audio,loudness,10,5,dB,interaction,nats/token,0.05587050280598618,0.029540021597649416,0.08287982639110066
+Qwen2-Audio,loudness,10,5,dB,direct_accuracy,percentage points,1.6203703703703702,0.5787037037037037,2.8935185185185186
+Qwen2-Audio,loudness,10,5,dB,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Qwen2-Audio,loudness,15,5,dB,positive,percentage points,5.555555555555555,0.9259259259259258,10.185185185185185
+Qwen2-Audio,loudness,15,5,dB,negative,percentage points,-6.481481481481481,-12.037037037037036,-1.3888888888888888
+Qwen2-Audio,loudness,15,5,dB,crossover,percentage points,-0.4629629629629629,-4.62962962962963,3.7037037037037033
+Qwen2-Audio,loudness,15,5,dB,wrong_crossover,percentage points,0.4629629629629629,-3.7037037037037033,4.62962962962963
+Qwen2-Audio,loudness,15,5,dB,baseline,nats/token,0.4994139069943029,0.3759748921147735,0.6252460301588386
+Qwen2-Audio,loudness,15,5,dB,positive_lift,nats/token,0.025654547211910954,-0.03524677706061801,0.08477911056747446
+Qwen2-Audio,loudness,15,5,dB,negative_lift,nats/token,0.08519600803632411,0.021997273830871814,0.14827500600175317
+Qwen2-Audio,loudness,15,5,dB,interaction,nats/token,0.11085055524823509,0.06719939140033167,0.15584415890008396
+Qwen2-Audio,loudness,15,5,dB,direct_accuracy,percentage points,2.662037037037037,1.2731481481481481,4.166666666666666
+Qwen2-Audio,loudness,15,5,dB,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Qwen2-Audio,loudness,20,5,dB,positive,percentage points,10.185185185185185,4.166666666666666,16.203703703703702
+Qwen2-Audio,loudness,20,5,dB,negative,percentage points,-8.333333333333332,-13.88888888888889,-2.314814814814815
+Qwen2-Audio,loudness,20,5,dB,crossover,percentage points,0.9259259259259258,-3.7152777777777803,5.555555555555555
+Qwen2-Audio,loudness,20,5,dB,wrong_crossover,percentage points,-0.9259259259259258,-5.092592592592593,3.2407407407407405
+Qwen2-Audio,loudness,20,5,dB,baseline,nats/token,0.708038185929093,0.5551820543576157,0.8649337787015663
+Qwen2-Audio,loudness,20,5,dB,positive_lift,nats/token,0.021968940998801624,-0.053369275481500125,0.09523721781769709
+Qwen2-Audio,loudness,20,5,dB,negative_lift,nats/token,0.1312011694762598,0.05016512659812883,0.2120175642213207
+Qwen2-Audio,loudness,20,5,dB,interaction,nats/token,0.15317011047506146,0.09473899463935069,0.2111704500552147
+Qwen2-Audio,loudness,20,5,dB,direct_accuracy,percentage points,2.8935185185185186,1.0416666666666665,4.74537037037037
+Qwen2-Audio,loudness,20,5,dB,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Qwen2-Audio,duration,1.2,0.6,s,positive,percentage points,-1.3888888888888888,-5.555555555555555,2.7777777777777777
+Qwen2-Audio,duration,1.2,0.6,s,negative,percentage points,1.3888888888888888,-5.092592592592593,7.4074074074074066
+Qwen2-Audio,duration,1.2,0.6,s,crossover,percentage points,0.0,-4.62962962962963,4.62962962962963
+Qwen2-Audio,duration,1.2,0.6,s,wrong_crossover,percentage points,0.0,-3.2407407407407405,3.2407407407407405
+Qwen2-Audio,duration,1.2,0.6,s,baseline,nats/token,0.33622924512290975,0.23410094362429562,0.44130273883792953
+Qwen2-Audio,duration,1.2,0.6,s,positive_lift,nats/token,-0.01054394050647649,-0.06133483496423236,0.03857578486576567
+Qwen2-Audio,duration,1.2,0.6,s,negative_lift,nats/token,0.10621960262406528,0.05157632988294764,0.1621998373065097
+Qwen2-Audio,duration,1.2,0.6,s,interaction,nats/token,0.0956756621175888,0.06490198677468284,0.12892992666414382
+Qwen2-Audio,duration,1.2,0.6,s,direct_accuracy,percentage points,1.9675925925925926,0.23148148148148145,3.8194444444444446
+Qwen2-Audio,duration,1.2,0.6,s,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Qwen2-Audio,duration,1.8,0.6,s,positive,percentage points,4.166666666666666,0.0,8.796296296296296
+Qwen2-Audio,duration,1.8,0.6,s,negative,percentage points,-6.018518518518518,-12.037037037037036,-0.4629629629629629
+Qwen2-Audio,duration,1.8,0.6,s,crossover,percentage points,-2.314814814814815,-6.944444444444445,1.8518518518518516
+Qwen2-Audio,duration,1.8,0.6,s,wrong_crossover,percentage points,-0.4629629629629629,-3.2407407407407405,2.314814814814815
+Qwen2-Audio,duration,1.8,0.6,s,baseline,nats/token,0.6025440177804233,0.4571327189215456,0.7492525587645004
+Qwen2-Audio,duration,1.8,0.6,s,positive_lift,nats/token,-0.019948718931549588,-0.09154860558758908,0.054218519075854885
+Qwen2-Audio,duration,1.8,0.6,s,negative_lift,nats/token,0.17046543882050658,0.09307871820835244,0.2479942100803092
+Qwen2-Audio,duration,1.8,0.6,s,interaction,nats/token,0.15051671988895698,0.10745619555529051,0.1938091537256843
+Qwen2-Audio,duration,1.8,0.6,s,direct_accuracy,percentage points,5.208333333333334,2.8935185185185186,7.638888888888889
+Qwen2-Audio,duration,1.8,0.6,s,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Qwen2-Audio,duration,2.4,0.6,s,positive,percentage points,7.87037037037037,3.2407407407407405,12.962962962962962
+Qwen2-Audio,duration,2.4,0.6,s,negative,percentage points,-6.481481481481481,-12.962962962962962,-0.4629629629629629
+Qwen2-Audio,duration,2.4,0.6,s,crossover,percentage points,0.4629629629629629,-4.62962962962963,5.555555555555555
+Qwen2-Audio,duration,2.4,0.6,s,wrong_crossover,percentage points,-0.9259259259259258,-3.7037037037037033,1.8518518518518516
+Qwen2-Audio,duration,2.4,0.6,s,baseline,nats/token,0.8539980565140394,0.6679476470951882,1.0446486317315884
+Qwen2-Audio,duration,2.4,0.6,s,positive_lift,nats/token,-0.04377286964356781,-0.1328638770988119,0.04766570005471372
+Qwen2-Audio,duration,2.4,0.6,s,negative_lift,nats/token,0.24245817110106477,0.14589883724190517,0.3348904422755864
+Qwen2-Audio,duration,2.4,0.6,s,interaction,nats/token,0.1986853014574969,0.14836158314017836,0.24819896341233683
+Qwen2-Audio,duration,2.4,0.6,s,direct_accuracy,percentage points,6.365740740740741,3.935185185185185,8.912037037037036
+Qwen2-Audio,duration,2.4,0.6,s,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Qwen2.5-Omni,loudness,10,5,dB,positive,percentage points,4.62962962962963,-0.4629629629629629,10.185185185185185
+Qwen2.5-Omni,loudness,10,5,dB,negative,percentage points,-6.018518518518518,-10.648148148148149,-1.3888888888888888
+Qwen2.5-Omni,loudness,10,5,dB,crossover,percentage points,0.0,-6.018518518518518,6.481481481481481
+Qwen2.5-Omni,loudness,10,5,dB,wrong_crossover,percentage points,1.3888888888888888,-1.3888888888888888,4.166666666666666
+Qwen2.5-Omni,loudness,10,5,dB,baseline,nats/token,0.102533135580292,0.07401355792584197,0.13085896635205208
+Qwen2.5-Omni,loudness,10,5,dB,positive_lift,nats/token,0.05623813653150092,0.03279907689836624,0.07966523256083388
+Qwen2.5-Omni,loudness,10,5,dB,negative_lift,nats/token,0.14343892369948594,0.11728148154101804,0.17208772973969896
+Qwen2.5-Omni,loudness,10,5,dB,interaction,nats/token,0.1996770602309868,0.1698265481268242,0.23175183096014437
+Qwen2.5-Omni,loudness,10,5,dB,direct_accuracy,percentage points,3.356481481481482,1.8518518518518516,4.976851851851852
+Qwen2.5-Omni,loudness,10,5,dB,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Qwen2.5-Omni,loudness,15,5,dB,positive,percentage points,6.944444444444445,1.8518518518518516,12.5
+Qwen2.5-Omni,loudness,15,5,dB,negative,percentage points,-7.87037037037037,-13.425925925925927,-2.314814814814815
+Qwen2.5-Omni,loudness,15,5,dB,crossover,percentage points,0.0,-6.944444444444445,6.481481481481481
+Qwen2.5-Omni,loudness,15,5,dB,wrong_crossover,percentage points,0.9259259259259258,-1.8518518518518516,3.7037037037037033
+Qwen2.5-Omni,loudness,15,5,dB,baseline,nats/token,0.19731857339753822,0.15197445176911703,0.2437248544186815
+Qwen2.5-Omni,loudness,15,5,dB,positive_lift,nats/token,0.11856381050394568,0.08680117955767244,0.1515730981142648
+Qwen2.5-Omni,loudness,15,5,dB,negative_lift,nats/token,0.2554065345137155,0.21212524409053152,0.30134694799604894
+Qwen2.5-Omni,loudness,15,5,dB,interaction,nats/token,0.3739703450176613,0.3193217907941547,0.4322939426776664
+Qwen2.5-Omni,loudness,15,5,dB,direct_accuracy,percentage points,6.828703703703703,4.62962962962963,9.143518518518519
+Qwen2.5-Omni,loudness,15,5,dB,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Qwen2.5-Omni,loudness,20,5,dB,positive,percentage points,6.944444444444445,1.3888888888888888,12.5
+Qwen2.5-Omni,loudness,20,5,dB,negative,percentage points,-9.25925925925926,-14.814814814814813,-4.166666666666666
+Qwen2.5-Omni,loudness,20,5,dB,crossover,percentage points,-0.9259259259259258,-7.4074074074074066,6.018518518518518
+Qwen2.5-Omni,loudness,20,5,dB,wrong_crossover,percentage points,1.3888888888888888,-1.3888888888888888,4.62962962962963
+Qwen2.5-Omni,loudness,20,5,dB,baseline,nats/token,0.3043447356853623,0.24186194575568024,0.3703580372492722
+Qwen2.5-Omni,loudness,20,5,dB,positive_lift,nats/token,0.1505346731450747,0.10975670556912705,0.19461332020251396
+Qwen2.5-Omni,loudness,20,5,dB,negative_lift,nats/token,0.3352734581557915,0.28074232557539497,0.3923491355251927
+Qwen2.5-Omni,loudness,20,5,dB,interaction,nats/token,0.48580813130086625,0.414568090264177,0.56146107898564
+Qwen2.5-Omni,loudness,20,5,dB,direct_accuracy,percentage points,7.523148148148148,5.092592592592593,10.069444444444445
+Qwen2.5-Omni,loudness,20,5,dB,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Qwen2.5-Omni,duration,1.2,0.6,s,positive,percentage points,6.018518518518518,1.8518518518518516,10.185185185185185
+Qwen2.5-Omni,duration,1.2,0.6,s,negative,percentage points,3.2407407407407405,-2.7777777777777777,9.722222222222223
+Qwen2.5-Omni,duration,1.2,0.6,s,crossover,percentage points,5.555555555555555,-0.9259259259259258,12.037037037037036
+Qwen2.5-Omni,duration,1.2,0.6,s,wrong_crossover,percentage points,-3.7037037037037033,-6.481481481481481,-1.3888888888888888
+Qwen2.5-Omni,duration,1.2,0.6,s,baseline,nats/token,0.230163375766018,0.18495075620234688,0.2764581361890155
+Qwen2.5-Omni,duration,1.2,0.6,s,positive_lift,nats/token,0.022618118973673787,-0.02175653275488364,0.06819868005284122
+Qwen2.5-Omni,duration,1.2,0.6,s,negative_lift,nats/token,0.19810776625288581,0.14848834005975103,0.2462624841902899
+Qwen2.5-Omni,duration,1.2,0.6,s,interaction,nats/token,0.22072588522655964,0.1739149893063668,0.2696842531449089
+Qwen2.5-Omni,duration,1.2,0.6,s,direct_accuracy,percentage points,4.74537037037037,2.5462962962962963,6.944444444444445
+Qwen2.5-Omni,duration,1.2,0.6,s,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Qwen2.5-Omni,duration,1.8,0.6,s,positive,percentage points,6.018518518518518,1.3888888888888888,10.648148148148149
+Qwen2.5-Omni,duration,1.8,0.6,s,negative,percentage points,-1.3888888888888888,-9.25925925925926,6.018518518518518
+Qwen2.5-Omni,duration,1.8,0.6,s,crossover,percentage points,3.7037037037037033,-3.2407407407407405,10.648148148148149
+Qwen2.5-Omni,duration,1.8,0.6,s,wrong_crossover,percentage points,-0.9259259259259258,-4.62962962962963,2.7777777777777777
+Qwen2.5-Omni,duration,1.8,0.6,s,baseline,nats/token,0.3493313503284209,0.29651358748116635,0.4046943845720575
+Qwen2.5-Omni,duration,1.8,0.6,s,positive_lift,nats/token,0.08453278670932364,0.04018791991675354,0.1318223261591463
+Qwen2.5-Omni,duration,1.8,0.6,s,negative_lift,nats/token,0.28004985893258666,0.22958713248556517,0.33085947614582534
+Qwen2.5-Omni,duration,1.8,0.6,s,interaction,nats/token,0.3645826456419101,0.30563167230892546,0.42495331991347934
+Qwen2.5-Omni,duration,1.8,0.6,s,direct_accuracy,percentage points,6.944444444444445,4.861111111111112,9.027777777777777
+Qwen2.5-Omni,duration,1.8,0.6,s,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Qwen2.5-Omni,duration,2.4,0.6,s,positive,percentage points,6.944444444444445,1.8518518518518516,12.037037037037036
+Qwen2.5-Omni,duration,2.4,0.6,s,negative,percentage points,-0.4629629629629629,-7.4074074074074066,6.481481481481481
+Qwen2.5-Omni,duration,2.4,0.6,s,crossover,percentage points,5.555555555555555,-0.9259259259259258,12.037037037037036
+Qwen2.5-Omni,duration,2.4,0.6,s,wrong_crossover,percentage points,-0.9259259259259258,-4.62962962962963,2.7777777777777777
+Qwen2.5-Omni,duration,2.4,0.6,s,baseline,nats/token,0.4450592786900271,0.3761100639242714,0.5184459459687608
+Qwen2.5-Omni,duration,2.4,0.6,s,positive_lift,nats/token,0.13003691292253255,0.07653579326911707,0.1863267754326691
+Qwen2.5-Omni,duration,2.4,0.6,s,negative_lift,nats/token,0.36310277769209487,0.29815670183463827,0.4271340431351331
+Qwen2.5-Omni,duration,2.4,0.6,s,interaction,nats/token,0.4931396906146273,0.42190034160714873,0.5681106823767891
+Qwen2.5-Omni,duration,2.4,0.6,s,direct_accuracy,percentage points,8.333333333333332,5.902777777777778,10.87962962962963
+Qwen2.5-Omni,duration,2.4,0.6,s,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Qwen3-Omni,loudness,10,5,dB,positive,percentage points,2.7777777777777777,-1.8518518518518516,6.944444444444445
+Qwen3-Omni,loudness,10,5,dB,negative,percentage points,-2.7777777777777777,-7.4074074074074066,1.3888888888888888
+Qwen3-Omni,loudness,10,5,dB,crossover,percentage points,0.9259259259259258,-4.166666666666666,6.018518518518518
+Qwen3-Omni,loudness,10,5,dB,wrong_crossover,percentage points,0.9259259259259258,-2.314814814814815,4.166666666666666
+Qwen3-Omni,loudness,10,5,dB,baseline,nats/token,0.08901316269789893,0.04551791987665909,0.13217275717753946
+Qwen3-Omni,loudness,10,5,dB,positive_lift,nats/token,0.11863884093433892,0.07849633415180791,0.159240434327237
+Qwen3-Omni,loudness,10,5,dB,negative_lift,nats/token,0.1960596743141942,0.14858028819733754,0.24420364229215746
+Qwen3-Omni,loudness,10,5,dB,interaction,nats/token,0.3146985152485331,0.26038260970181326,0.37059437758282787
+Qwen3-Omni,loudness,10,5,dB,direct_accuracy,percentage points,4.976851851851852,2.430555555555556,7.638888888888889
+Qwen3-Omni,loudness,10,5,dB,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Qwen3-Omni,loudness,15,5,dB,positive,percentage points,6.481481481481481,1.3888888888888888,11.574074074074074
+Qwen3-Omni,loudness,15,5,dB,negative,percentage points,-7.87037037037037,-12.962962962962962,-2.7777777777777777
+Qwen3-Omni,loudness,15,5,dB,crossover,percentage points,0.9259259259259258,-5.555555555555555,7.4074074074074066
+Qwen3-Omni,loudness,15,5,dB,wrong_crossover,percentage points,2.314814814814815,-0.4629629629629629,5.555555555555555
+Qwen3-Omni,loudness,15,5,dB,baseline,nats/token,0.2292617705559363,0.1650387156906314,0.2917265084466681
+Qwen3-Omni,loudness,15,5,dB,positive_lift,nats/token,0.1574798275379281,0.10562345604347269,0.21182998076668563
+Qwen3-Omni,loudness,15,5,dB,negative_lift,nats/token,0.3461426766337546,0.2789875416422816,0.41330533914243894
+Qwen3-Omni,loudness,15,5,dB,interaction,nats/token,0.5036225041716826,0.4215164461768452,0.5890945656008342
+Qwen3-Omni,loudness,15,5,dB,direct_accuracy,percentage points,8.912037037037036,5.787037037037037,12.152777777777777
+Qwen3-Omni,loudness,15,5,dB,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Qwen3-Omni,loudness,20,5,dB,positive,percentage points,9.722222222222223,4.166666666666666,15.277777777777779
+Qwen3-Omni,loudness,20,5,dB,negative,percentage points,-10.648148148148149,-16.666666666666664,-5.092592592592593
+Qwen3-Omni,loudness,20,5,dB,crossover,percentage points,0.0,-6.944444444444445,6.944444444444445
+Qwen3-Omni,loudness,20,5,dB,wrong_crossover,percentage points,0.9259259259259258,-2.314814814814815,4.166666666666666
+Qwen3-Omni,loudness,20,5,dB,baseline,nats/token,0.38887552235596723,0.30731449414479933,0.46819741822054534
+Qwen3-Omni,loudness,20,5,dB,positive_lift,nats/token,0.14282512265399866,0.08316483313976868,0.20726973205822116
+Qwen3-Omni,loudness,20,5,dB,negative_lift,nats/token,0.4446285017682072,0.3708939293103031,0.5164529702452715
+Qwen3-Omni,loudness,20,5,dB,interaction,nats/token,0.5874536244222056,0.49411069228192334,0.6833623258995409
+Qwen3-Omni,loudness,20,5,dB,direct_accuracy,percentage points,9.027777777777777,5.671296296296297,12.38425925925926
+Qwen3-Omni,loudness,20,5,dB,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Qwen3-Omni,duration,1.2,0.6,s,positive,percentage points,4.62962962962963,0.9259259259259258,8.796296296296296
+Qwen3-Omni,duration,1.2,0.6,s,negative,percentage points,0.4629629629629629,-5.092592592592593,6.018518518518518
+Qwen3-Omni,duration,1.2,0.6,s,crossover,percentage points,1.3888888888888888,-4.62962962962963,7.4074074074074066
+Qwen3-Omni,duration,1.2,0.6,s,wrong_crossover,percentage points,-3.7037037037037033,-6.481481481481481,-1.3888888888888888
+Qwen3-Omni,duration,1.2,0.6,s,baseline,nats/token,0.19675725909276226,0.15823688363628297,0.2367484088440023
+Qwen3-Omni,duration,1.2,0.6,s,positive_lift,nats/token,0.046115889818557444,0.00722112304705254,0.0838227380678411
+Qwen3-Omni,duration,1.2,0.6,s,negative_lift,nats/token,0.17798553030605288,0.13892703912864182,0.22013152322377927
+Qwen3-Omni,duration,1.2,0.6,s,interaction,nats/token,0.22410142012461023,0.18522518451283543,0.2631867265138438
+Qwen3-Omni,duration,1.2,0.6,s,direct_accuracy,percentage points,10.416666666666668,7.986111111111111,13.078703703703704
+Qwen3-Omni,duration,1.2,0.6,s,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Qwen3-Omni,duration,1.8,0.6,s,positive,percentage points,6.481481481481481,2.314814814814815,11.11111111111111
+Qwen3-Omni,duration,1.8,0.6,s,negative,percentage points,-4.62962962962963,-10.648148148148149,1.8518518518518516
+Qwen3-Omni,duration,1.8,0.6,s,crossover,percentage points,-0.9259259259259258,-6.944444444444445,5.555555555555555
+Qwen3-Omni,duration,1.8,0.6,s,wrong_crossover,percentage points,-2.7777777777777777,-6.018518518518518,0.4629629629629629
+Qwen3-Omni,duration,1.8,0.6,s,baseline,nats/token,0.42526014775657933,0.367108602088599,0.48820659788104914
+Qwen3-Omni,duration,1.8,0.6,s,positive_lift,nats/token,0.03530498909506684,-0.014380293738485341,0.08618862298739235
+Qwen3-Omni,duration,1.8,0.6,s,negative_lift,nats/token,0.3624146520919736,0.30888706052041504,0.4171951969231617
+Qwen3-Omni,duration,1.8,0.6,s,interaction,nats/token,0.3977196411870405,0.3385063489858648,0.4589286054755553
+Qwen3-Omni,duration,1.8,0.6,s,direct_accuracy,percentage points,17.12962962962963,14.120370370370368,20.13888888888889
+Qwen3-Omni,duration,1.8,0.6,s,noaudio_accuracy,percentage points,0.0,0.0,0.0
+Qwen3-Omni,duration,2.4,0.6,s,positive,percentage points,4.166666666666666,-0.4629629629629629,9.25925925925926
+Qwen3-Omni,duration,2.4,0.6,s,negative,percentage points,-2.7777777777777777,-9.722222222222223,4.166666666666666
+Qwen3-Omni,duration,2.4,0.6,s,crossover,percentage points,-0.9259259259259258,-7.418981481481484,6.018518518518518
+Qwen3-Omni,duration,2.4,0.6,s,wrong_crossover,percentage points,-2.314814814814815,-5.555555555555555,0.9259259259259258
+Qwen3-Omni,duration,2.4,0.6,s,baseline,nats/token,0.5592572296492433,0.49109722368025627,0.6338134691352022
+Qwen3-Omni,duration,2.4,0.6,s,positive_lift,nats/token,0.032179080983827775,-0.02527131488119145,0.09143973543357362
+Qwen3-Omni,duration,2.4,0.6,s,negative_lift,nats/token,0.5179678396763375,0.44461244117379245,0.5913446387876719
+Qwen3-Omni,duration,2.4,0.6,s,interaction,nats/token,0.5501469206601652,0.4808434823340241,0.6232709634333302
+Qwen3-Omni,duration,2.4,0.6,s,direct_accuracy,percentage points,20.60185185185185,17.59259259259259,23.61111111111111
+Qwen3-Omni,duration,2.4,0.6,s,noaudio_accuracy,percentage points,0.0,0.0,0.0
