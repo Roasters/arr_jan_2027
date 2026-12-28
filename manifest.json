@@ -3,381 +3,6 @@
   "cohort": "confirm",
   "examples": [
     {
-      "attribute": "order",
-      "attribute_label": "Temporal order: first / last",
-      "variant": "equal",
-      "example_number": 1,
-      "item_id": "bp_0075__order__equal",
-      "base_pair_id": "bp_0075",
-      "caption1": "ocean waves",
-      "caption2": "a helicopter",
-      "positive_world": "world_0",
-      "instructions": {
-        "positive": "Describe the sound that occurs first.",
-        "negative": "Describe the sound that occurs last."
-      },
-      "qc": {
-        "len_world_0": 96000,
-        "finite_world_0": true,
-        "clip_world_0": 0,
-        "peak_world_0": -11.262,
-        "len_world_1": 96000,
-        "finite_world_1": true,
-        "clip_world_1": 0,
-        "peak_world_1": -11.262,
-        "ab_energy_db": 0.0,
-        "ab_rms_db": 0.0,
-        "ab_len": 96000,
-        "order_permutation": true,
-        "passed": true
-      },
-      "synthesis": {
-        "slot_onsets": [
-          3200,
-          48000
-        ],
-        "slot_gains_db": [
-          0.0,
-          0.0
-        ],
-        "group_gain_db": 8.686661818707667e-12
-      },
-      "worlds": {
-        "world_0": {
-          "audio_path": "audio/order/example_01_world_0.wav",
-          "original_audio_path": "original_audio/order/bp_0075__order__equal__world_0.wav",
-          "original_sha256": "125a7cb3c714a71e434b943295ff597930b51e6d46ac5b98d939b47487fc0e79",
-          "audio_sha256": "a739a466cea713b5f8a22721e317d30787b3e47cd560211f5e6492d9c5159f3b",
-          "sample_rate": 16000,
-          "channels": 1,
-          "duration_seconds": 6,
-          "pcm_max_absolute_error": 3.0516646802425385e-05,
-          "answers": {
-            "positive": "ocean waves",
-            "negative": "a helicopter"
-          },
-          "event1_role": "first",
-          "event2_role": "last"
-        },
-        "world_1": {
-          "audio_path": "audio/order/example_01_world_1.wav",
-          "original_audio_path": "original_audio/order/bp_0075__order__equal__world_1.wav",
-          "original_sha256": "0379d14144b6b69435bd485393a68c1fd946aabbf7aefb4e68d00c8e62556bfe",
-          "audio_sha256": "729742e0db53fbd554e3927d3fd16d119896ada86a401dabed7bb0ddd91f2fc9",
-          "sample_rate": 16000,
-          "channels": 1,
-          "duration_seconds": 6,
-          "pcm_max_absolute_error": 3.0516646802425385e-05,
-          "answers": {
-            "positive": "a helicopter",
-            "negative": "ocean waves"
-          },
-          "event1_role": "last",
-          "event2_role": "first"
-        }
-      }
-    },
-    {
-      "attribute": "order",
-      "attribute_label": "Temporal order: first / last",
-      "variant": "equal",
-      "example_number": 2,
-      "item_id": "bp_0037__order__equal",
-      "base_pair_id": "bp_0037",
-      "caption1": "a train passing",
-      "caption2": "crickets chirping",
-      "positive_world": "world_0",
-      "instructions": {
-        "positive": "Describe the sound that occurs first.",
-        "negative": "Describe the sound that occurs last."
-      },
-      "qc": {
-        "len_world_0": 96000,
-        "finite_world_0": true,
-        "clip_world_0": 0,
-        "peak_world_0": -10.935,
-        "len_world_1": 96000,
-        "finite_world_1": true,
-        "clip_world_1": 0,
-        "peak_world_1": -10.935,
-        "ab_energy_db": 0.0,
-        "ab_rms_db": 0.0,
-        "ab_len": 96000,
-        "order_permutation": true,
-        "passed": true
-      },
-      "synthesis": {
-        "slot_onsets": [
-          6400,
-          51200
-        ],
-        "slot_gains_db": [
-          0.0,
-          0.0
-        ],
-        "group_gain_db": 8.686661818707667e-12
-      },
-      "worlds": {
-        "world_0": {
-          "audio_path": "audio/order/example_02_world_0.wav",
-          "original_audio_path": "original_audio/order/bp_0037__order__equal__world_0.wav",
-          "original_sha256": "1fcc684b19347c51a8ab3285722ad72238f985477462c8871f150d3ac8bd25d2",
-          "audio_sha256": "f2e03df2d4bcf81a731966628d28c7b28cd614c2c115430fc76db12af91a1090",
-          "sample_rate": 16000,
-          "channels": 1,
-          "duration_seconds": 6,
-          "pcm_max_absolute_error": 3.051571547985077e-05,
-          "answers": {
-            "positive": "a train passing",
-            "negative": "crickets chirping"
-          },
-          "event1_role": "first",
-          "event2_role": "last"
-        },
-        "world_1": {
-          "audio_path": "audio/order/example_02_world_1.wav",
-          "original_audio_path": "original_audio/order/bp_0037__order__equal__world_1.wav",
-          "original_sha256": "f9384907a58ae17fc35a05a98bc873c46e730aafa9d8d183c10ec26315f53587",
-          "audio_sha256": "d76b5a1b7021aa18aa21b07f167f94cb88d45b914982fceca3c9ca418daf01e8",
-          "sample_rate": 16000,
-          "channels": 1,
-          "duration_seconds": 6,
-          "pcm_max_absolute_error": 3.051571547985077e-05,
-          "answers": {
-            "positive": "crickets chirping",
-            "negative": "a train passing"
-          },
-          "event1_role": "last",
-          "event2_role": "first"
-        }
-      }
-    },
-    {
-      "attribute": "order",
-      "attribute_label": "Temporal order: first / last",
-      "variant": "equal",
-      "example_number": 3,
-      "item_id": "bp_0069__order__equal",
-      "base_pair_id": "bp_0069",
-      "caption1": "a vacuum cleaner",
-      "caption2": "wind blowing",
-      "positive_world": "world_1",
-      "instructions": {
-        "positive": "Describe the sound that occurs first.",
-        "negative": "Describe the sound that occurs last."
-      },
-      "qc": {
-        "len_world_1": 96000,
-        "finite_world_1": true,
-        "clip_world_1": 0,
-        "peak_world_1": -12.943,
-        "len_world_0": 96000,
-        "finite_world_0": true,
-        "clip_world_0": 0,
-        "peak_world_0": -12.943,
-        "ab_energy_db": 0.0,
-        "ab_rms_db": 0.0,
-        "ab_len": 96000,
-        "order_permutation": true,
-        "passed": true
-      },
-      "synthesis": {
-        "slot_onsets": [
-          3200,
-          48000
-        ],
-        "slot_gains_db": [
-          0.0,
-          0.0
-        ],
-        "group_gain_db": 8.686661818707667e-12
-      },
-      "worlds": {
-        "world_0": {
-          "audio_path": "audio/order/example_03_world_0.wav",
-          "original_audio_path": "original_audio/order/bp_0069__order__equal__world_0.wav",
-          "original_sha256": "2186797d5d4440aad59ecd1b25397b5028f7ec760aae423ba008c7115dbbe558",
-          "audio_sha256": "a168e2980b026843ba854e5b9d7d36e7130853a04dea6935ae69520606ab8471",
-          "sample_rate": 16000,
-          "channels": 1,
-          "duration_seconds": 6,
-          "pcm_max_absolute_error": 3.0516646802425385e-05,
-          "answers": {
-            "positive": "wind blowing",
-            "negative": "a vacuum cleaner"
-          },
-          "event1_role": "last",
-          "event2_role": "first"
-        },
-        "world_1": {
-          "audio_path": "audio/order/example_03_world_1.wav",
-          "original_audio_path": "original_audio/order/bp_0069__order__equal__world_1.wav",
-          "original_sha256": "7fdbf57c255bf1ab316bf58fa6f217f7a88c4ca68e31e1ebc6062425a29f786c",
-          "audio_sha256": "37d0f196217dccbb7227038d6d1af4255fa57a30fcf42c8ceec59ffe4bfc17c2",
-          "sample_rate": 16000,
-          "channels": 1,
-          "duration_seconds": 6,
-          "pcm_max_absolute_error": 3.0516646802425385e-05,
-          "answers": {
-            "positive": "a vacuum cleaner",
-            "negative": "wind blowing"
-          },
-          "event1_role": "first",
-          "event2_role": "last"
-        }
-      }
-    },
-    {
-      "attribute": "order",
-      "attribute_label": "Temporal order: first / last",
-      "variant": "equal",
-      "example_number": 4,
-      "item_id": "bp_0071__order__equal",
-      "base_pair_id": "bp_0071",
-      "caption1": "a washing machine",
-      "caption2": "rain falling",
-      "positive_world": "world_0",
-      "instructions": {
-        "positive": "Describe the sound that occurs first.",
-        "negative": "Describe the sound that occurs last."
-      },
-      "qc": {
-        "len_world_0": 96000,
-        "finite_world_0": true,
-        "clip_world_0": 0,
-        "peak_world_0": -7.0,
-        "len_world_1": 96000,
-        "finite_world_1": true,
-        "clip_world_1": 0,
-        "peak_world_1": -7.0,
-        "ab_energy_db": 0.0,
-        "ab_rms_db": 0.0,
-        "ab_len": 96000,
-        "order_permutation": true,
-        "passed": true
-      },
-      "synthesis": {
-        "slot_onsets": [
-          9600,
-          54400
-        ],
-        "slot_gains_db": [
-          0.0,
-          0.0
-        ],
-        "group_gain_db": -0.16678554063179088
-      },
-      "worlds": {
-        "world_0": {
-          "audio_path": "audio/order/example_04_world_0.wav",
-          "original_audio_path": "original_audio/order/bp_0071__order__equal__world_0.wav",
-          "original_sha256": "066e1b2ceb5a38a538ffb9bb12a23c337a81f3c5ad53788e3a388c35aa745ed4",
-          "audio_sha256": "fb502bd0ee9ebaeea141174233a16779da6afa3b1c5a0a3956140f2ee54519cd",
-          "sample_rate": 16000,
-          "channels": 1,
-          "duration_seconds": 6,
-          "pcm_max_absolute_error": 3.051571547985077e-05,
-          "answers": {
-            "positive": "a washing machine",
-            "negative": "rain falling"
-          },
-          "event1_role": "first",
-          "event2_role": "last"
-        },
-        "world_1": {
-          "audio_path": "audio/order/example_04_world_1.wav",
-          "original_audio_path": "original_audio/order/bp_0071__order__equal__world_1.wav",
-          "original_sha256": "9d8177aca5428f7c16ee5e69d11b24ffb7a5d2b77046e6dd380e28f34bef3761",
-          "audio_sha256": "27976375c9ecdbffea3b8a6b123ab90fdf7022fc66c1b21d6340a44063de082d",
-          "sample_rate": 16000,
-          "channels": 1,
-          "duration_seconds": 6,
-          "pcm_max_absolute_error": 3.051571547985077e-05,
-          "answers": {
-            "positive": "rain falling",
-            "negative": "a washing machine"
-          },
-          "event1_role": "last",
-          "event2_role": "first"
-        }
-      }
-    },
-    {
-      "attribute": "order",
-      "attribute_label": "Temporal order: first / last",
-      "variant": "equal",
-      "example_number": 5,
-      "item_id": "bp_0073__order__equal",
-      "base_pair_id": "bp_0073",
-      "caption1": "a toilet flushing",
-      "caption2": "an airplane",
-      "positive_world": "world_0",
-      "instructions": {
-        "positive": "Describe the sound that occurs first.",
-        "negative": "Describe the sound that occurs last."
-      },
-      "qc": {
-        "len_world_0": 96000,
-        "finite_world_0": true,
-        "clip_world_0": 0,
-        "peak_world_0": -14.439,
-        "len_world_1": 96000,
-        "finite_world_1": true,
-        "clip_world_1": 0,
-        "peak_world_1": -14.439,
-        "ab_energy_db": 0.0,
-        "ab_rms_db": 0.0,
-        "ab_len": 96000,
-        "order_permutation": true,
-        "passed": true
-      },
-      "synthesis": {
-        "slot_onsets": [
-          6400,
-          51200
-        ],
-        "slot_gains_db": [
-          0.0,
-          0.0
-        ],
-        "group_gain_db": 8.686661818707667e-12
-      },
-      "worlds": {
-        "world_0": {
-          "audio_path": "audio/order/example_05_world_0.wav",
-          "original_audio_path": "original_audio/order/bp_0073__order__equal__world_0.wav",
-          "original_sha256": "7cc2ebb760460cc318939d468b08e30b1b82f141f7fef51ce41ecc03ec9133c0",
-          "audio_sha256": "b7c3e80ea7dd3c524787d2aea0381f16fd6f23636e35424f6fe3d8dc73727fdb",
-          "sample_rate": 16000,
-          "channels": 1,
-          "duration_seconds": 6,
-          "pcm_max_absolute_error": 3.0516646802425385e-05,
-          "answers": {
-            "positive": "a toilet flushing",
-            "negative": "an airplane"
-          },
-          "event1_role": "first",
-          "event2_role": "last"
-        },
-        "world_1": {
-          "audio_path": "audio/order/example_05_world_1.wav",
-          "original_audio_path": "original_audio/order/bp_0073__order__equal__world_1.wav",
-          "original_sha256": "4cba6934cd448fade6a84e21f47266d9e559d04d3a05a3d2c9d65c4ca7530bf8",
-          "audio_sha256": "815542f653b1a77bb173b779b4e4bce2a63af4327baab2840a6fb61de4ab5171",
-          "sample_rate": 16000,
-          "channels": 1,
-          "duration_seconds": 6,
-          "pcm_max_absolute_error": 3.0516646802425385e-05,
-          "answers": {
-            "positive": "an airplane",
-            "negative": "a toilet flushing"
-          },
-          "event1_role": "last",
-          "event2_role": "first"
-        }
-      }
-    },
-    {
       "attribute": "loudness",
       "attribute_label": "Loudness: louder / quieter",
       "variant": "natural",
@@ -1089,6 +714,381 @@
           },
           "event1_role": "shorter",
           "event2_role": "longer"
+        }
+      }
+    },
+    {
+      "attribute": "order",
+      "attribute_label": "Temporal order: first / last",
+      "variant": "equal",
+      "example_number": 1,
+      "item_id": "bp_0075__order__equal",
+      "base_pair_id": "bp_0075",
+      "caption1": "ocean waves",
+      "caption2": "a helicopter",
+      "positive_world": "world_0",
+      "instructions": {
+        "positive": "Describe the sound that occurs first.",
+        "negative": "Describe the sound that occurs last."
+      },
+      "qc": {
+        "len_world_0": 96000,
+        "finite_world_0": true,
+        "clip_world_0": 0,
+        "peak_world_0": -11.262,
+        "len_world_1": 96000,
+        "finite_world_1": true,
+        "clip_world_1": 0,
+        "peak_world_1": -11.262,
+        "ab_energy_db": 0.0,
+        "ab_rms_db": 0.0,
+        "ab_len": 96000,
+        "order_permutation": true,
+        "passed": true
+      },
+      "synthesis": {
+        "slot_onsets": [
+          3200,
+          48000
+        ],
+        "slot_gains_db": [
+          0.0,
+          0.0
+        ],
+        "group_gain_db": 8.686661818707667e-12
+      },
+      "worlds": {
+        "world_0": {
+          "audio_path": "audio/order/example_01_world_0.wav",
+          "original_audio_path": "original_audio/order/bp_0075__order__equal__world_0.wav",
+          "original_sha256": "125a7cb3c714a71e434b943295ff597930b51e6d46ac5b98d939b47487fc0e79",
+          "audio_sha256": "a739a466cea713b5f8a22721e317d30787b3e47cd560211f5e6492d9c5159f3b",
+          "sample_rate": 16000,
+          "channels": 1,
+          "duration_seconds": 6,
+          "pcm_max_absolute_error": 3.0516646802425385e-05,
+          "answers": {
+            "positive": "ocean waves",
+            "negative": "a helicopter"
+          },
+          "event1_role": "first",
+          "event2_role": "last"
+        },
+        "world_1": {
+          "audio_path": "audio/order/example_01_world_1.wav",
+          "original_audio_path": "original_audio/order/bp_0075__order__equal__world_1.wav",
+          "original_sha256": "0379d14144b6b69435bd485393a68c1fd946aabbf7aefb4e68d00c8e62556bfe",
+          "audio_sha256": "729742e0db53fbd554e3927d3fd16d119896ada86a401dabed7bb0ddd91f2fc9",
+          "sample_rate": 16000,
+          "channels": 1,
+          "duration_seconds": 6,
+          "pcm_max_absolute_error": 3.0516646802425385e-05,
+          "answers": {
+            "positive": "a helicopter",
+            "negative": "ocean waves"
+          },
+          "event1_role": "last",
+          "event2_role": "first"
+        }
+      }
+    },
+    {
+      "attribute": "order",
+      "attribute_label": "Temporal order: first / last",
+      "variant": "equal",
+      "example_number": 2,
+      "item_id": "bp_0037__order__equal",
+      "base_pair_id": "bp_0037",
+      "caption1": "a train passing",
+      "caption2": "crickets chirping",
+      "positive_world": "world_0",
+      "instructions": {
+        "positive": "Describe the sound that occurs first.",
+        "negative": "Describe the sound that occurs last."
+      },
+      "qc": {
+        "len_world_0": 96000,
+        "finite_world_0": true,
+        "clip_world_0": 0,
+        "peak_world_0": -10.935,
+        "len_world_1": 96000,
+        "finite_world_1": true,
+        "clip_world_1": 0,
+        "peak_world_1": -10.935,
+        "ab_energy_db": 0.0,
+        "ab_rms_db": 0.0,
+        "ab_len": 96000,
+        "order_permutation": true,
+        "passed": true
+      },
+      "synthesis": {
+        "slot_onsets": [
+          6400,
+          51200
+        ],
+        "slot_gains_db": [
+          0.0,
+          0.0
+        ],
+        "group_gain_db": 8.686661818707667e-12
+      },
+      "worlds": {
+        "world_0": {
+          "audio_path": "audio/order/example_02_world_0.wav",
+          "original_audio_path": "original_audio/order/bp_0037__order__equal__world_0.wav",
+          "original_sha256": "1fcc684b19347c51a8ab3285722ad72238f985477462c8871f150d3ac8bd25d2",
+          "audio_sha256": "f2e03df2d4bcf81a731966628d28c7b28cd614c2c115430fc76db12af91a1090",
+          "sample_rate": 16000,
+          "channels": 1,
+          "duration_seconds": 6,
+          "pcm_max_absolute_error": 3.051571547985077e-05,
+          "answers": {
+            "positive": "a train passing",
+            "negative": "crickets chirping"
+          },
+          "event1_role": "first",
+          "event2_role": "last"
+        },
+        "world_1": {
+          "audio_path": "audio/order/example_02_world_1.wav",
+          "original_audio_path": "original_audio/order/bp_0037__order__equal__world_1.wav",
+          "original_sha256": "f9384907a58ae17fc35a05a98bc873c46e730aafa9d8d183c10ec26315f53587",
+          "audio_sha256": "d76b5a1b7021aa18aa21b07f167f94cb88d45b914982fceca3c9ca418daf01e8",
+          "sample_rate": 16000,
+          "channels": 1,
+          "duration_seconds": 6,
+          "pcm_max_absolute_error": 3.051571547985077e-05,
+          "answers": {
+            "positive": "crickets chirping",
+            "negative": "a train passing"
+          },
+          "event1_role": "last",
+          "event2_role": "first"
+        }
+      }
+    },
+    {
+      "attribute": "order",
+      "attribute_label": "Temporal order: first / last",
+      "variant": "equal",
+      "example_number": 3,
+      "item_id": "bp_0069__order__equal",
+      "base_pair_id": "bp_0069",
+      "caption1": "a vacuum cleaner",
+      "caption2": "wind blowing",
+      "positive_world": "world_1",
+      "instructions": {
+        "positive": "Describe the sound that occurs first.",
+        "negative": "Describe the sound that occurs last."
+      },
+      "qc": {
+        "len_world_1": 96000,
+        "finite_world_1": true,
+        "clip_world_1": 0,
+        "peak_world_1": -12.943,
+        "len_world_0": 96000,
+        "finite_world_0": true,
+        "clip_world_0": 0,
+        "peak_world_0": -12.943,
+        "ab_energy_db": 0.0,
+        "ab_rms_db": 0.0,
+        "ab_len": 96000,
+        "order_permutation": true,
+        "passed": true
+      },
+      "synthesis": {
+        "slot_onsets": [
+          3200,
+          48000
+        ],
+        "slot_gains_db": [
+          0.0,
+          0.0
+        ],
+        "group_gain_db": 8.686661818707667e-12
+      },
+      "worlds": {
+        "world_0": {
+          "audio_path": "audio/order/example_03_world_0.wav",
+          "original_audio_path": "original_audio/order/bp_0069__order__equal__world_0.wav",
+          "original_sha256": "2186797d5d4440aad59ecd1b25397b5028f7ec760aae423ba008c7115dbbe558",
+          "audio_sha256": "a168e2980b026843ba854e5b9d7d36e7130853a04dea6935ae69520606ab8471",
+          "sample_rate": 16000,
+          "channels": 1,
+          "duration_seconds": 6,
+          "pcm_max_absolute_error": 3.0516646802425385e-05,
+          "answers": {
+            "positive": "wind blowing",
+            "negative": "a vacuum cleaner"
+          },
+          "event1_role": "last",
+          "event2_role": "first"
+        },
+        "world_1": {
+          "audio_path": "audio/order/example_03_world_1.wav",
+          "original_audio_path": "original_audio/order/bp_0069__order__equal__world_1.wav",
+          "original_sha256": "7fdbf57c255bf1ab316bf58fa6f217f7a88c4ca68e31e1ebc6062425a29f786c",
+          "audio_sha256": "37d0f196217dccbb7227038d6d1af4255fa57a30fcf42c8ceec59ffe4bfc17c2",
+          "sample_rate": 16000,
+          "channels": 1,
+          "duration_seconds": 6,
+          "pcm_max_absolute_error": 3.0516646802425385e-05,
+          "answers": {
+            "positive": "a vacuum cleaner",
+            "negative": "wind blowing"
+          },
+          "event1_role": "first",
+          "event2_role": "last"
+        }
+      }
+    },
+    {
+      "attribute": "order",
+      "attribute_label": "Temporal order: first / last",
+      "variant": "equal",
+      "example_number": 4,
+      "item_id": "bp_0071__order__equal",
+      "base_pair_id": "bp_0071",
+      "caption1": "a washing machine",
+      "caption2": "rain falling",
+      "positive_world": "world_0",
+      "instructions": {
+        "positive": "Describe the sound that occurs first.",
+        "negative": "Describe the sound that occurs last."
+      },
+      "qc": {
+        "len_world_0": 96000,
+        "finite_world_0": true,
+        "clip_world_0": 0,
+        "peak_world_0": -7.0,
+        "len_world_1": 96000,
+        "finite_world_1": true,
+        "clip_world_1": 0,
+        "peak_world_1": -7.0,
+        "ab_energy_db": 0.0,
+        "ab_rms_db": 0.0,
+        "ab_len": 96000,
+        "order_permutation": true,
+        "passed": true
+      },
+      "synthesis": {
+        "slot_onsets": [
+          9600,
+          54400
+        ],
+        "slot_gains_db": [
+          0.0,
+          0.0
+        ],
+        "group_gain_db": -0.16678554063179088
+      },
+      "worlds": {
+        "world_0": {
+          "audio_path": "audio/order/example_04_world_0.wav",
+          "original_audio_path": "original_audio/order/bp_0071__order__equal__world_0.wav",
+          "original_sha256": "066e1b2ceb5a38a538ffb9bb12a23c337a81f3c5ad53788e3a388c35aa745ed4",
+          "audio_sha256": "fb502bd0ee9ebaeea141174233a16779da6afa3b1c5a0a3956140f2ee54519cd",
+          "sample_rate": 16000,
+          "channels": 1,
+          "duration_seconds": 6,
+          "pcm_max_absolute_error": 3.051571547985077e-05,
+          "answers": {
+            "positive": "a washing machine",
+            "negative": "rain falling"
+          },
+          "event1_role": "first",
+          "event2_role": "last"
+        },
+        "world_1": {
+          "audio_path": "audio/order/example_04_world_1.wav",
+          "original_audio_path": "original_audio/order/bp_0071__order__equal__world_1.wav",
+          "original_sha256": "9d8177aca5428f7c16ee5e69d11b24ffb7a5d2b77046e6dd380e28f34bef3761",
+          "audio_sha256": "27976375c9ecdbffea3b8a6b123ab90fdf7022fc66c1b21d6340a44063de082d",
+          "sample_rate": 16000,
+          "channels": 1,
+          "duration_seconds": 6,
+          "pcm_max_absolute_error": 3.051571547985077e-05,
+          "answers": {
+            "positive": "rain falling",
+            "negative": "a washing machine"
+          },
+          "event1_role": "last",
+          "event2_role": "first"
+        }
+      }
+    },
+    {
+      "attribute": "order",
+      "attribute_label": "Temporal order: first / last",
+      "variant": "equal",
+      "example_number": 5,
+      "item_id": "bp_0073__order__equal",
+      "base_pair_id": "bp_0073",
+      "caption1": "a toilet flushing",
+      "caption2": "an airplane",
+      "positive_world": "world_0",
+      "instructions": {
+        "positive": "Describe the sound that occurs first.",
+        "negative": "Describe the sound that occurs last."
+      },
+      "qc": {
+        "len_world_0": 96000,
+        "finite_world_0": true,
+        "clip_world_0": 0,
+        "peak_world_0": -14.439,
+        "len_world_1": 96000,
+        "finite_world_1": true,
+        "clip_world_1": 0,
+        "peak_world_1": -14.439,
+        "ab_energy_db": 0.0,
+        "ab_rms_db": 0.0,
+        "ab_len": 96000,
+        "order_permutation": true,
+        "passed": true
+      },
+      "synthesis": {
+        "slot_onsets": [
+          6400,
+          51200
+        ],
+        "slot_gains_db": [
+          0.0,
+          0.0
+        ],
+        "group_gain_db": 8.686661818707667e-12
+      },
+      "worlds": {
+        "world_0": {
+          "audio_path": "audio/order/example_05_world_0.wav",
+          "original_audio_path": "original_audio/order/bp_0073__order__equal__world_0.wav",
+          "original_sha256": "7cc2ebb760460cc318939d468b08e30b1b82f141f7fef51ce41ecc03ec9133c0",
+          "audio_sha256": "b7c3e80ea7dd3c524787d2aea0381f16fd6f23636e35424f6fe3d8dc73727fdb",
+          "sample_rate": 16000,
+          "channels": 1,
+          "duration_seconds": 6,
+          "pcm_max_absolute_error": 3.0516646802425385e-05,
+          "answers": {
+            "positive": "a toilet flushing",
+            "negative": "an airplane"
+          },
+          "event1_role": "first",
+          "event2_role": "last"
+        },
+        "world_1": {
+          "audio_path": "audio/order/example_05_world_1.wav",
+          "original_audio_path": "original_audio/order/bp_0073__order__equal__world_1.wav",
+          "original_sha256": "4cba6934cd448fade6a84e21f47266d9e559d04d3a05a3d2c9d65c4ca7530bf8",
+          "audio_sha256": "815542f653b1a77bb173b779b4e4bce2a63af4327baab2840a6fb61de4ab5171",
+          "sample_rate": 16000,
+          "channels": 1,
+          "duration_seconds": 6,
+          "pcm_max_absolute_error": 3.0516646802425385e-05,
+          "answers": {
+            "positive": "an airplane",
+            "negative": "a toilet flushing"
+          },
+          "event1_role": "last",
+          "event2_role": "first"
         }
       }
     }
