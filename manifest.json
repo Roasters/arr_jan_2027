@@ -1116,7 +1116,7 @@
       "wind"
     ],
     "model_scores_used": false,
-    "policy": "All primary variants in the source run pass signal QC; greedily maximize new sound classes, with seeded SHA-256 tie-breaking; reuse the same pairs across attributes."
+    "policy": "All fixed-contrast variants in the source run pass signal QC; greedily maximize new sound classes, with seeded SHA-256 tie-breaking; reuse the same pairs across attributes."
   },
   "audio_conversion": "Original FLOAT WAVs copied byte-for-byte; browser WAVs are PCM16 with no gain, normalization, resampling, trimming, or compression.",
   "score_files": {

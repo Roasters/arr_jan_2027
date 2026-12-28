@@ -1152,7 +1152,7 @@
   {
     "pair": "bp_0075",
     "relation": "loudness",
-    "condition": "primary",
+    "condition": "fixed_contrast",
     "worlds": {
       "world_0": {
         "path": "audio/loudness/example_01_world_0.wav",
@@ -1175,7 +1175,7 @@
   {
     "pair": "bp_0037",
     "relation": "loudness",
-    "condition": "primary",
+    "condition": "fixed_contrast",
     "worlds": {
       "world_0": {
         "path": "audio/loudness/example_02_world_0.wav",
@@ -1198,7 +1198,7 @@
   {
     "pair": "bp_0069",
     "relation": "loudness",
-    "condition": "primary",
+    "condition": "fixed_contrast",
     "worlds": {
       "world_0": {
         "path": "audio/loudness/example_03_world_0.wav",
@@ -1221,7 +1221,7 @@
   {
     "pair": "bp_0071",
     "relation": "loudness",
-    "condition": "primary",
+    "condition": "fixed_contrast",
     "worlds": {
       "world_0": {
         "path": "audio/loudness/example_04_world_0.wav",
@@ -1244,7 +1244,7 @@
   {
     "pair": "bp_0073",
     "relation": "loudness",
-    "condition": "primary",
+    "condition": "fixed_contrast",
     "worlds": {
       "world_0": {
         "path": "audio/loudness/example_05_world_0.wav",
@@ -1267,7 +1267,7 @@
   {
     "pair": "bp_0075",
     "relation": "duration",
-    "condition": "primary",
+    "condition": "fixed_contrast",
     "worlds": {
       "world_0": {
         "path": "audio/duration/example_01_world_0.wav",
@@ -1290,7 +1290,7 @@
   {
     "pair": "bp_0037",
     "relation": "duration",
-    "condition": "primary",
+    "condition": "fixed_contrast",
     "worlds": {
       "world_0": {
         "path": "audio/duration/example_02_world_0.wav",
@@ -1313,7 +1313,7 @@
   {
     "pair": "bp_0069",
     "relation": "duration",
-    "condition": "primary",
+    "condition": "fixed_contrast",
     "worlds": {
       "world_0": {
         "path": "audio/duration/example_03_world_0.wav",
@@ -1336,7 +1336,7 @@
   {
     "pair": "bp_0071",
     "relation": "duration",
-    "condition": "primary",
+    "condition": "fixed_contrast",
     "worlds": {
       "world_0": {
         "path": "audio/duration/example_04_world_0.wav",
@@ -1359,7 +1359,7 @@
   {
     "pair": "bp_0073",
     "relation": "duration",
-    "condition": "primary",
+    "condition": "fixed_contrast",
     "worlds": {
       "world_0": {
         "path": "audio/duration/example_05_world_0.wav",
